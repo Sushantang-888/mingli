@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>命理排盘 · 八字 + 紫微</title>
   <link rel="stylesheet" href="style.css?v=37">
+  <link rel="stylesheet" href="life-case.css?v=2">
 </head>
 <body>
   <div class="page">
@@ -25,6 +26,7 @@
       <datalist id="city-list"></datalist>
       <button id="paipan-btn" onclick="doPaipanAll()" style="display:none">排盘</button>
       <button id="save-btn" class="save-btn" onclick="saveChart()" style="display:none">保存命例</button>
+      <a class="chart-book-btn life-entry" href="#jobs">名人命例</a>
       <button class="chart-book-btn" onclick="toggleChartList()">命例册</button>
       <span id="login-btn" class="login-btn" onclick="toggleSupabaseAuth()">登录</span>
     </div>
@@ -93,8 +95,13 @@
   <script src="iztro.min.js"></script>
   <script src="glossary.js?v=22"></script>
   <script src="quiz-import.js?v=2"></script>
-  <script src="bazi.js?v=44"></script>
-  <script src="ziwei.js?v=11"></script>
+  <script src="people-data.js?v=2"></script>
+  <script src="natal-studies.js?v=1"></script>
+  <script src="people-cases.js?v=2"></script>
+  <script src="jobs-events.js?v=2"></script>
+  <script src="life-case.js?v=2"></script>
+  <script src="bazi.js?v=47"></script>
+  <script src="ziwei.js?v=13"></script>
   <script>
     /* 共享排盘：同时排八字和紫微 */
     function doPaipanAll() {

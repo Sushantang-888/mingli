@@ -1,0 +1,27 @@
+.quiz-layout.life-layout {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:20px;align-items:start}
+.life-layout .board-slot {min-width:0;overflow:auto}
+.life-layout #quiz-questions {margin:0;max-width:none;min-width:0;padding:22px;background:#fcfbf7;border:1px solid #dbd6c9;color:#292923}
+.life-layout .life-head {border-bottom:2px solid #354d45;padding-bottom:12px}
+.life-layout h2 {margin:5px 0;font:600 26px/1.4 Georgia,serif}
+.life-layout details {border-bottom:1px solid #dad5c9}
+.life-layout summary {cursor:pointer;padding:12px 0;font-weight:650;line-height:1.5}
+.life-layout time {display:inline-block;color:#49645c;min-width:98px;font:13px/1.5 monospace}
+.life-layout p {font-size:14px;line-height:1.65;margin:7px 0}
+.life-layout a {color:#205e50;text-decoration:underline}
+.life-layout textarea {width:100%;box-sizing:border-box;min-height:68px;padding:8px;margin:5px 0 12px;font:inherit}
+.life-layout button,.life-layout select {min-height:38px;padding:4px 10px;font:inherit}
+.life-layout .readings {background:#f1eee6;border-left:3px solid #9b8560;padding:7px 12px;margin:10px 0}
+@media(max-width:920px){.quiz-layout.life-layout{grid-template-columns:minmax(0,1fr)}}
+.life-layout .life-date {border:1px solid #a8b9ad;background:#f4f7f2;color:#204f40;border-radius:5px;cursor:pointer;font:600 13px/1.4 monospace;margin-right:5px}
+.life-layout .life-date[aria-pressed="true"] {background:#285542;color:white}
+.life-position {display:none}
+.life-layout .life-position {display:block;border-left:3px solid #285542;padding:6px 12px;color:#244536}
+@media(min-width:921px){.life-layout .board-slot{position:sticky;top:6px;max-height:calc(100vh - 12px);box-sizing:border-box}}
+.life-layout .life-fit{display:inline-block;background:#e9eee8;color:#304b3a;border-radius:4px;padding:2px 7px;font-size:12px;font-weight:600;white-space:nowrap;vertical-align:middle}
+
+.person-picker{display:block;padding-bottom:10px}.life-layout .life-event a{overflow-wrap:anywhere}
+
+.life-entry {text-decoration:none;white-space:nowrap}
+.life-head .profile-jump {margin:8px 0 0 8px}
+.life-profile {scroll-margin-top:12px}
+.life-profile a {overflow-wrap:anywhere}

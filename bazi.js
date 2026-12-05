@@ -342,7 +342,7 @@ function switchBaziView(mode) {
   applyBaziViewMode(mode);
   applyRelSpace();
   renderCurYun();
-  if (window.innerWidth < 768) {
+  if (window.innerWidth < 768 && !CURRENT_CHART?.lifeKey) {
     showToast(mode === 'liunian' ? '即将翻转横屏' : '即将转回竖屏');
   }
   fitBaziChart();
@@ -361,7 +361,7 @@ function goToday() {
   closeYunDropdown();
   applyRelSpace();
   renderCurYun();
-  showToast(window.innerWidth < 768 ? '已选中当前年月，请横屏查看' : '已选中当前年月');
+  showToast(window.innerWidth < 768 && !CURRENT_CHART?.lifeKey ? '已选中当前年月，请横屏查看' : '已选中当前年月');
   fitBaziChart();
   requestAnimationFrame(function () {
     requestAnimationFrame(renderBaziRelations);
@@ -402,7 +402,7 @@ function fitBaziChart() {
   var chart = wrap ? wrap.querySelector('.chart') : null;
   if (!wrap || !chart) return;
   var mobile = window.innerWidth < 768;
-  var isLandscape = mobile && BAZI_VIEW_MODE === 'liunian';
+  var isLandscape = mobile && BAZI_VIEW_MODE === 'liunian' && !CURRENT_CHART?.lifeKey;
 
   if (!mobile) {
     wrap.classList.remove('landscape');
@@ -429,6 +429,7 @@ function fitBaziChart() {
   var contentW = (maxX - minX) + padL + padR;
   var contentH = chart.scrollHeight;
   // 横屏：可用宽度 = 手机高度（旋转后变宽）；竖屏：可用宽度 = 卡片宽
+  if (mobile && CURRENT_CHART?.lifeKey) wrap.style.width = '';
   var avail = isLandscape ? window.innerHeight : (wrap.clientWidth || 358);
   var scale = Math.min(1, avail / contentW);
 
@@ -1146,7 +1147,7 @@ function baziPaipan() {
   // 城市 → 经度 → 真太阳时（未匹配城市时按北京时间 120°E）
   var geo = CITY_GEO[cityName];
   var lng = geo ? geo.lng : 120;
-  var trueTime = calcTrueSolarTime(year, month, day, hour, minute, lng);
+  var trueTime = jobsBirthInput(year, month, day, hour, minute, cityName) || calcTrueSolarTime(year, month, day, hour, minute, lng);
 
   var data = calcBazi(trueTime.year, trueTime.month, trueTime.day, trueTime.hour, trueTime.minute, gender);
   renderChart(data);
@@ -1190,6 +1191,7 @@ function updateActionButtons() {
 
 /* 输入框改动：标记 DIRTY + 重置排盘状态（等重新排盘） */
 function onInputChange() {
+  if (CURRENT_CHART?.lifeKey) renderQuizQuestions(null);
   DIRTY = true;
   PAIPANED = false;
   updateActionButtons();
@@ -1205,6 +1207,8 @@ function toggleInputEdit() {
 /* 页面加载后，填充城市列表并默认载入「我」命例 */
 window.addEventListener('DOMContentLoaded', function () {
   fillCityList();
+  seedJobsCase();
+  seedLifePeople();
   importQuizBank();
   autoTagQuizCharts();  // 一次性把「xx年命例」普通命例批量转成大赛命例
   importQuizQuestions2025();  // 把 2025 大赛题目写入对应命例
@@ -1212,7 +1216,10 @@ window.addEventListener('DOMContentLoaded', function () {
   refreshSupabaseUser();
   // 默认命例：优先载入「我」，找不到则用输入框默认值排盘
   var me = loadCharts().find(function (c) { return c.name === '我'; });
-  if (me) {
+  const requested = loadCharts().find(c => c.lifeKey && "#"+c.lifeKey === location.hash);
+  if (requested) {
+    applyChart(requested);
+  } else if (me) {
     applyChart(me);
   } else {
     baziPaipan();
@@ -1856,6 +1863,11 @@ function renderQuizQuestions(chart) {
   var el = document.getElementById('quiz-questions');
   var layout = document.getElementById('quiz-layout');
   if (!el) return;
+  const person = lifePeopleByKey.get(chart?.lifeKey);
+  layout.classList.toggle("life-layout", !!person || chart?.lifeKey === "jobs");
+  layout.querySelector('.life-position')?.remove();
+  if (person) {layout.classList.remove('is-quiz');renderLifePerson(el,chart,person);return;}
+  if (chart?.lifeKey === "jobs") { renderJobsCase(el); return; }
   if (!chart || !chart.isQuiz) {
     el.innerHTML = '';
     if (layout) layout.classList.remove('is-quiz');

@@ -114,9 +114,10 @@ function ziweiPaipan() {
   var hour = parseInt(document.getElementById('in-hour').value, 10) || 0;
   var gender = (parseInt(document.getElementById('in-gender').value, 10) === 1) ? '男' : '女';
   if (!y || !m || !d) { alert('请填写完整的出生日期'); return; }
-  var timeIndex = hourToTimeIndex(hour);
+  var t = jobsBirthInput(y, m, d, hour, Number(document.getElementById("in-minute").value), document.getElementById("in-city").value.trim());
+  var timeIndex = hourToTimeIndex(t ? t.hour : hour);
   try {
-    ASTROLABE = iztro.astro.bySolar(y + '-' + m + '-' + d, timeIndex, gender, true, 'zh-CN');
+    ASTROLABE = iztro.astro.bySolar((t ? [t.year,t.month,t.day] : [y,m,d]).join('-'), timeIndex, gender, true, 'zh-CN');
     HOROSCOPE = ASTROLABE.horoscope();
   } catch (e) { alert('排盘失败：' + e.message); return; }
   renderPalaces();
