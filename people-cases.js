@@ -4,7 +4,11 @@ const lifePeopleByKey = new Map(lifePeople.map(person => [person.key, person]));
 const lifeViews = new Map();
 
 function lifeView(person) {
-  if (!lifeViews.has(person.key)) lifeViews.set(person.key, {episode:0, date:null, mode:'solar'});
+  if (!lifeViews.has(person.key)) {
+    const episode = linkedLifeEpisode(person.key);
+    const firstEvent = person.events[person.episodes[episode][0]];
+    lifeViews.set(person.key, {episode, date:firstEvent.when, mode:'solar'});
+  }
   return lifeViews.get(person.key);
 }
 
@@ -34,7 +38,7 @@ function personPicker(host) {
   select.value = CURRENT_CHART.lifeKey;
   select.onchange = () => {
     const next = loadCharts().find(c=>c.lifeKey===select.value);
-    history.replaceState(null,'','#'+select.value);
+    setLifeLocation(select.value,select.value === 'jobs' ? jobsEpisode : lifeView(lifePeopleByKey.get(select.value)).episode);
     applyChart(next);
   };
   label.append(select);
@@ -99,7 +103,7 @@ function lifeEventCard(p,e,notes) {
   const reference = e.palace==='疾厄'&&exact ? ' 本命疾厄宫见'+lifeStars(lifePalace('疾厄'))+'；流月化忌为'+horoscope.monthly.mutagen[3]+'。' : '';
   const ziReason = score.alternate ? e.alternateReading : e.ziwei;
   const baziReason = score.alternate && e.alternateBazi ? e.alternateBazi : e.bazi;
-  return '<details class="life-event" data-id="'+e.when+'" '+(selected===e.when?'open':'')+'><summary><button type="button" class="life-date" data-date="'+e.when+'" aria-pressed="false">'+dateCaption+'</button> '+escapeHtml(e.title)+' <span class="life-fit">匹配度 '+score.total+'%</span></summary>'+
+  return '<details class="life-event" data-id="'+e.when+'" '+(selected===e.when?'open':'')+'><summary><button type="button" class="life-date" data-date="'+e.when+'" aria-pressed="false">'+dateCaption+'</button> 本站双盘对读与批注 <span class="life-fit">匹配度 '+score.total+'%</span></summary>'+
     '<p>'+escapeHtml(e.fact)+'</p><p>'+source+'</p><p>'+media+'</p>'+(e.extra?'<p>'+lifeLink(e.extra)+'</p>':'')+
     (e.account?'<p><b>本人或亲历者材料</b>　'+escapeHtml(e.account)+' '+lifeLink(e.accountSource,'核对出处')+'</p>':'')+
     '<div class="readings"><p><b>八字　'+dy+' · '+gz.getYear()+'年'+m+'</b></p><p>'+escapeHtml(baziReason)+'</p>'+
@@ -124,60 +128,87 @@ function researchLinks(sourceIds) {
   }).join(' · ');
 }
 
-function renderCaseResearch(key, events) {
-  const research = caseResearch[key];
-  function note(entry, matchedEvents) {
-    const dates = matchedEvents.map(e => '<button type="button" class="script-date" data-script-date="' +
-      escapeHtml(e.when) + '">' + escapeHtml(e.date) + ' · 对照此节点</button>').join(' ');
-    return '<div class="research-note"><h4>' + escapeHtml(entry.heading) + '</h4><small>' +
-      escapeHtml(entry.depth) + '</small><p>' + escapeHtml(entry.story) + '</p><p class="research-links">' +
-      researchLinks(entry.sources) + '</p>' + dates + '</div>';
-  }
-  const current = [];
-  const others = [];
-  for (const entry of research.notes) {
-    const matched = events.filter(e => entry.dates.includes(e.date));
-    if (matched.length) current.push(note(entry, matched));
-    else others.push(note(entry, []));
-  }
-  const uncovered = events.filter(e => !research.notes.some(entry => entry.dates.includes(e.date)));
-  const gaps = uncovered.length ? '<p class="research-gap">本期尚无可核对的对标段落：' +
-    uncovered.map(e => escapeHtml(e.date + ' ' + e.title)).join('；') + '。</p>' : '';
-  const method = research.method ? research.method.map(m => '<h4>' + escapeHtml(m.heading) +
-    '</h4><p>' + escapeHtml(m.text) + '</p><p class="research-links">' + researchLinks(m.sources) + '</p>').join('') :
-    '<p>' + (research.notes.length ? '已核对的节目文字讲述人物经历，未见作者用八字或紫微解释这些节点。' :
-    '现有材料不足以确认这四组作者怎样用八字或紫微解释此人。') + '下方双盘解读由本站撰写。</p>';
-  return '<details class="case-research" open><summary>对标节目讲了什么 · 有没有讲命理</summary><p>' +
-    escapeHtml(research.overview) + '</p>' + current.join('') + gaps +
-    (research.gap ? '<p>' + escapeHtml(research.gap) + '</p>' : '') +
-    (others.length ? '<details class="research-more"><summary>这个人物的其他对标段落（' + others.length +
-      '）</summary>' + others.join('') + '</details>' : '') +
-    '<h3>博主怎样解盘</h3>' + method + '</details>';
+function eventProgramNote(entry) {
+  return '<div class="research-note"><b>' + escapeHtml(entry.heading) + '</b><small>' +
+    escapeHtml(entry.depth) + '</small><p>' + escapeHtml(entry.story) + '</p>' + researchLinks(entry.sources) + '</div>';
 }
 
-function episodeScript(key, episodeIndex, events) {
+function renderCaseResearch(research) {
+  return '<details class="case-research"><summary>查看这个人物的全部对标节目与取材范围</summary><p>' +
+    escapeHtml(research.overview) + '</p>' + research.notes.map(eventProgramNote).join('') +
+    (research.gap ? '<p>' + escapeHtml(research.gap) + '</p>' : '') +
+    (research.method || []).map(m => '<p><b>' + escapeHtml(m.heading) + '</b>　' + escapeHtml(m.text) +
+      '</p>' + researchLinks(m.sources)).join('') + '</details>';
+}
+
+function episodeScript(key, episodeIndex, events, eventCard) {
   const script = podcastEpisodes[key][episodeIndex];
-  const passages = events.map((event, i) =>
-    '<section class="spoken-passage"><button type="button" class="script-date" data-script-date="' +
-    event.when + '" aria-label="对照命盘与史料，' + escapeHtml(event.date) + '">' +
-    escapeHtml(event.date) + ' · 对照命盘与史料</button><p>' +
-    script.sections[i].split('\n\n').map(escapeHtml).join('</p><p>') + '</p>' +
-    (script.references?.[i] ? '<small>'+jobsLink(script.references[i][1],script.references[i][0])+'</small>' : '')+
-    '</section>'
+  const research = caseResearch[key];
+  const episodeNav = events.map(e =>
+    '<button class="passage-jump" type="button" data-jump="' + e.when + '"><time>' + escapeHtml(e.date) +
+    '</time><span>' + escapeHtml(e.title) + '</span>' + (key === 'jobs' ? jobsFitBadge(e) : '<span class="life-fit">匹配度 ' + variantScore(lifePeopleByKey.get(key),e).total + '%</span>') + '</button>'
   ).join('');
-  return renderCaseResearch(key, events) + '<details class="episode-script" open><summary>本期口播稿</summary>' +
-    passages + '<p class="spoken-reading"><b>本站读盘</b>　' + escapeHtml(script.reading) + '</p></details>';
+  const passages = events.map((e, i) => {
+    const notes = research.notes.filter(n => n.dates.includes(e.date));
+    const published = (research.publishedReadings || []).filter(n => n.dates.includes(e.date));
+    const program = notes.length ? '<div class="event-sources"><h5>对标节目讲到哪一步</h5>' +
+      notes.map(eventProgramNote).join('') + '</div>' : '';
+    const methods = published.map(n => '<div class="event-method"><h5>补充命理文章如何解这件事</h5><p>' +
+      escapeHtml(n.text) + '</p>' + jobsLink(n.url,n.label) + '</div>').join('');
+    const simon = key === 'jobs' && i === 0 ? research.method[[2,0,1,2][episodeIndex]] : null;
+    const author = simon ? '<div class="event-method"><h5>Simon 老师的紫微课 · 作者简介可核的部分</h5><p>' +
+      escapeHtml(simon.text) + '</p>' + researchLinks(simon.sources) + '</div>' : '';
+    const evidence = script.references?.[i] ||
+      (e.accountSource ? [e.accountSource.title,e.accountSource.url] : null);
+    const documentLink = typeof e.source === 'string' ? jobsLink(e.source,'事件史料') : lifeLink(e.source,'事件史料');
+    return '<section class="spoken-passage" id="passage-' + e.when + '" tabindex="-1"><h4>' +
+      escapeHtml(e.title) + '</h4><button type="button" class="script-date" data-script-date="' + e.when +
+      '" aria-pressed="false">' + escapeHtml(e.date) + ' · 定位左侧命盘</button><div class="passage-text"><p>' +
+      script.sections[i].split('\n\n').map(escapeHtml).join('</p><p>') + '</p></div>' +
+      '<div class="passage-citations">' + documentLink + (evidence ? ' · '+jobsLink(evidence[1],evidence[0]) : '') +
+      '</div>' + program + methods + author + eventCard(e) + '</section>';
+  }).join('');
+  const matches = events.filter(e=>research.notes.some(n=>n.dates.includes(e.date))).length;
+  const coverage = matches ? '本期三个节点中，有 '+matches+' 个可对照已收节目文字。' :
+    '本期三个节点尚无直接对应的已收节目段落。';
+  const attribution = key === 'jobs' ? 'Founders 讲传记与书信，Simon 老师另有紫微课。' :
+    matches ? '这些节目用访谈或史料讲经历；所核段落未以八字、紫微推演。' : research.overview;
+  return '<div class="episode-index" aria-label="本期事件">'+episodeNav+'</div>' +
+    '<p class="episode-coverage">' + escapeHtml(coverage + attribution) + '</p><article class="episode-script">' +
+    passages + '<p class="spoken-reading"><b>本站读盘 · 三个节点放在一起看</b><br>' +
+    escapeHtml(script.reading) + '</p></article>' + renderCaseResearch(research);
 }
 
 function bindScriptDates(panel) {
   panel.querySelectorAll('[data-script-date]').forEach(button => {
+    button.onclick = () => panel.querySelector('.life-event button[data-date="' + button.dataset.scriptDate + '"]').click();
+  });
+  panel.querySelectorAll('[data-jump]').forEach(button => {
     button.onclick = () => {
-      const date = panel.querySelector('.life-event button[data-date="' + button.dataset.scriptDate + '"]');
-      date.click();
-      date.focus({preventScroll:true});
-      date.scrollIntoView({block:'center'});
+      const passage = panel.querySelector('#passage-' + button.dataset.jump);
+      const date = passage.querySelector('[data-date]');
+      const key = CURRENT_CHART.lifeKey;
+      const person = lifePeopleByKey.get(key);
+      const record = (person ? person.events : jobsEvents).find(e=>e.when === date.dataset.date);
+      if (person) lifeView(person).date = record.when;
+      selectJobsDate(record, false);
+      passage.focus({preventScroll:true});
+      passage.scrollIntoView({block:'start'});
     };
   });
+}
+
+function linkedLifeEpisode(key) {
+  const value = new URLSearchParams(location.search).get('episode');
+  return location.hash === '#' + key && /^[1-4]$/.test(value) ? Number(value)-1 : 0;
+}
+
+function setLifeLocation(key, episode) {
+  const url = new URL(location.href);
+  url.hash = key;
+  if (episode) url.searchParams.set('episode',String(episode+1));
+  else url.searchParams.delete('episode');
+  history.replaceState(null,'',url);
 }
 
 function renderLifePerson(el,chart,p) {
@@ -187,10 +218,10 @@ function renderLifePerson(el,chart,p) {
   if(p.key==='kurt') options.push(['family','母亲回忆 19:20 · 校正约 18:50']);
   el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
     lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
-    '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<p>'+p.conclusion+'</p>':'')+
-    episodeScript(p.key,view.episode,episode.map(i=>p.events[i]))+
+    '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<details><summary>本期总论与双盘判断</summary><p>'+p.conclusion+'</p></details>':'')+
+    episodeScript(p.key,view.episode,episode.map(i=>p.events[i]),e=>lifeEventCard(p,e,chart.lifeNotes||{}))+
     '<details><summary>匹配度怎么算</summary><p>八字、紫微各 0–5 分。0 无具体对应，1 泛指，2 主题相关，3 有盘上直接对应，4 多项依据指向同类变化，5 可区分方向与时段。合计乘 10 为主观回顾分。年份或月份不详时不推断具体日期。影像只作资料入口，使用权逐件核实。</p></details>'+
-    episode.map(i=>lifeEventCard(p,p.events[i],chart.lifeNotes||{})).join('')+(view.episode===0?renderNatalProfile(p):'');
+    (view.episode===0?renderNatalProfile(p):'');
   bindScriptDates(el);
   personPicker(el.querySelector('header'));
   const clock=el.querySelector('.person-clock');
@@ -198,6 +229,7 @@ function renderLifePerson(el,chart,p) {
   clock.onchange=()=>{view.mode=clock.value;applyChart(chart);};
   el.querySelectorAll('[data-episode]').forEach(btn=>btn.onclick=()=>{
     view.episode=Number(btn.dataset.episode);
+    setLifeLocation(p.key,view.episode);
     view.date=p.events[p.episodes[view.episode][0]].when;
     renderLifePerson(el,chart,p);
   });
@@ -221,5 +253,16 @@ window.addEventListener('hashchange', () => {
   const key = location.hash.slice(1);
   if (key !== 'jobs' && !lifePeopleByKey.has(key)) return;
   const chart = loadCharts().find(c=>c.lifeKey===key);
-  if (chart) applyChart(chart);
+  if (!chart) return;
+  const episode = linkedLifeEpisode(key);
+  if (key === 'jobs') {
+    jobsEpisode = episode;
+    jobsOpen = jobsSelectedDate = jobsEpisodes[episode].dates[0];
+  } else {
+    const person = lifePeopleByKey.get(key);
+    const view = lifeView(person);
+    view.episode = episode;
+    view.date = person.events[person.episodes[episode][0]].when;
+  }
+  applyChart(chart);
 });

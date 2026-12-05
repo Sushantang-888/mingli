@@ -36,3 +36,21 @@
 .case-research small,.case-research .research-gap {color:#505f54}
 .case-research .research-links {font-size:13px;overflow-wrap:anywhere}
 .case-research .research-more {margin-left:12px}
+
+.life-layout .episode-index {display:grid;border-top:2px solid #354d45;margin:10px 0}
+.life-layout .passage-jump {display:grid;grid-template-columns:7.6em minmax(0,1fr) auto;align-items:baseline;gap:8px;padding:8px 2px;text-align:left;border:0;border-bottom:1px solid #dad5c9;background:transparent;color:#273c31;cursor:pointer;font-size:14px}
+.life-layout .passage-jump:hover,.life-layout .passage-jump:focus-visible {background:#ecf0e8}
+.life-layout .passage-jump time {min-width:0}
+.life-layout .episode-coverage,.life-layout .passage-citations {font-size:13px;color:#4a5f50;line-height:1.6;overflow-wrap:anywhere}
+.life-layout .spoken-passage {scroll-margin-top:10px;padding:13px 0 16px}
+.life-layout .spoken-passage + .spoken-passage {border-top:2px solid #a6b1a4}
+.life-layout .spoken-passage h4 {margin:0;color:#213e32;font-size:19px;line-height:1.45}
+.life-layout .script-date[aria-pressed="true"] {font-weight:700;color:#204b33}
+.life-layout .event-sources,.life-layout .event-method {background:#f0f3ec;border-left:3px solid #567763;margin:12px 0;padding:9px 12px;overflow-wrap:anywhere}
+.life-layout .event-method {background:#f6f1e8;border-color:#9b845b}
+.life-layout .spoken-passage h5 {font-size:14px;margin:0 0 6px}
+.life-layout .research-note small {display:block;color:#4a5e50;font-size:12px}
+.life-layout .event-sources p,.life-layout .event-method p,.life-layout .life-event p {font-size:14px;line-height:1.7;margin:5px 0}
+.life-layout .event-sources a,.life-layout .event-method a {font-size:13px}
+.life-layout .case-research .research-note {padding:8px 12px;margin:6px 0}
+@media(max-width:550px){.life-layout .passage-jump{grid-template-columns:minmax(0,1fr) auto}.life-layout .passage-jump time{grid-column:1}.life-layout .passage-jump span:nth-child(2){grid-column:1/-1;grid-row:2}.life-layout .passage-jump .life-fit{grid-column:2;grid-row:1}.life-layout #quiz-questions{padding:14px}.life-layout .episode-script{padding:3px 10px}}
