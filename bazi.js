@@ -1216,6 +1216,7 @@ window.addEventListener('DOMContentLoaded', function () {
   refreshSupabaseUser();
   // 默认命例：优先载入「我」，找不到则用输入框默认值排盘
   var me = loadCharts().find(function (c) { return c.name === '我'; });
+  const retired = openRetiredLifeLink();
   const requested = loadCharts().find(c => c.lifeKey && "#"+c.lifeKey === location.hash);
   if (requested) {
     applyChart(requested);
@@ -1229,6 +1230,7 @@ window.addEventListener('DOMContentLoaded', function () {
     var el = document.getElementById(id);
     if (el) el.addEventListener('input', onInputChange);
   });
+  if (retired) document.getElementById('chart-list-panel').style.display = 'block';
   updateInputSummary();
   updateActionButtons();
 });
@@ -2426,7 +2428,7 @@ function deleteChart(id) {
 
 /* 渲染命例列表 */
 function renderChartList() {
-  var charts = loadCharts();
+  var charts = loadCharts().filter(c => c.lifeKey !== "whitney");
   var listEl = document.getElementById('chart-list');
   var countEl = document.getElementById('chart-count');
   if (countEl) countEl.textContent = charts.length ? '（共 ' + charts.length + ' 个）' : '';

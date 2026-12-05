@@ -248,8 +248,22 @@ function renderLifePerson(el,chart,p) {
   if(view.date) selectJobsDate(p.events.find(e=>e.when===view.date),false);
 }
 
+function openRetiredLifeLink() {
+  if (location.hash !== '#whitney') return false;
+  const url = new URL(location.href);
+  url.hash = '';
+  url.searchParams.delete('episode');
+  history.replaceState(null, '', url);
+  return true;
+}
+
 // Direct episode-library links also work when the site is already open.
 window.addEventListener('hashchange', () => {
+  if (openRetiredLifeLink()) {
+    renderChartList();
+    document.getElementById('chart-list-panel').style.display = 'block';
+    return;
+  }
   const key = location.hash.slice(1);
   if (key !== 'jobs' && !lifePeopleByKey.has(key)) return;
   const chart = loadCharts().find(c=>c.lifeKey===key);
