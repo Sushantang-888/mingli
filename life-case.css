@@ -30,3 +30,9 @@
 .life-layout .episode-script p {font-size:16px;line-height:1.85;margin:4px 0 14px}
 .life-layout .script-date {border:0;background:transparent;color:#315a47;padding:6px 0;text-decoration:underline;cursor:pointer;font-size:13px}
 .life-layout .spoken-reading {border-top:1px solid #dad5c9;padding-top:12px}
+.life-layout .case-research {padding:0 0 12px}
+.case-research h4 {margin:10px 0 2px;font-size:15px}
+.case-research .research-note {margin:10px 0;padding-left:12px;border-left:2px solid #b0bfae}
+.case-research small,.case-research .research-gap {color:#505f54}
+.case-research .research-links {font-size:13px;overflow-wrap:anywhere}
+.case-research .research-more {margin-left:12px}

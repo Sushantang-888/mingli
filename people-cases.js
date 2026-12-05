@@ -117,6 +117,44 @@ function lifeBirth(p) {
     '<p>原站近似式按分钟取整得 <b>'+p.solar+'</b>；NOAA 年角近似交叉计算约 '+p.check+'。出生地采用城市坐标。'+jobsLink(p.birth,'出生资料 · Rodden AA')+' · '+jobsLink('https://www.iana.org/time-zones','历史时区数据库')+' · '+jobsLink('https://gml.noaa.gov/grad/solcalc/solareqns.PDF','NOAA 算式')+'</p></details>';
 }
 
+function researchLinks(sourceIds) {
+  return sourceIds.map(id => {
+    const [label, url] = caseResearchSources[id];
+    return jobsLink(url, label);
+  }).join(' · ');
+}
+
+function renderCaseResearch(key, events) {
+  const research = caseResearch[key];
+  function note(entry, matchedEvents) {
+    const dates = matchedEvents.map(e => '<button type="button" class="script-date" data-script-date="' +
+      escapeHtml(e.when) + '">' + escapeHtml(e.date) + ' · 对照此节点</button>').join(' ');
+    return '<div class="research-note"><h4>' + escapeHtml(entry.heading) + '</h4><small>' +
+      escapeHtml(entry.depth) + '</small><p>' + escapeHtml(entry.story) + '</p><p class="research-links">' +
+      researchLinks(entry.sources) + '</p>' + dates + '</div>';
+  }
+  const current = [];
+  const others = [];
+  for (const entry of research.notes) {
+    const matched = events.filter(e => entry.dates.includes(e.date));
+    if (matched.length) current.push(note(entry, matched));
+    else others.push(note(entry, []));
+  }
+  const uncovered = events.filter(e => !research.notes.some(entry => entry.dates.includes(e.date)));
+  const gaps = uncovered.length ? '<p class="research-gap">本期尚无可核对的对标段落：' +
+    uncovered.map(e => escapeHtml(e.date + ' ' + e.title)).join('；') + '。</p>' : '';
+  const method = research.method ? research.method.map(m => '<h4>' + escapeHtml(m.heading) +
+    '</h4><p>' + escapeHtml(m.text) + '</p><p class="research-links">' + researchLinks(m.sources) + '</p>').join('') :
+    '<p>' + (research.notes.length ? '已核对的节目文字讲述人物经历，未见作者用八字或紫微解释这些节点。' :
+    '现有材料不足以确认这四组作者怎样用八字或紫微解释此人。') + '下方双盘解读由本站撰写。</p>';
+  return '<details class="case-research" open><summary>对标节目讲了什么 · 有没有讲命理</summary><p>' +
+    escapeHtml(research.overview) + '</p>' + current.join('') + gaps +
+    (research.gap ? '<p>' + escapeHtml(research.gap) + '</p>' : '') +
+    (others.length ? '<details class="research-more"><summary>这个人物的其他对标段落（' + others.length +
+      '）</summary>' + others.join('') + '</details>' : '') +
+    '<h3>博主怎样解盘</h3>' + method + '</details>';
+}
+
 function episodeScript(key, episodeIndex, events) {
   const script = podcastEpisodes[key][episodeIndex];
   const passages = events.map((event, i) =>
@@ -127,8 +165,8 @@ function episodeScript(key, episodeIndex, events) {
     (script.references?.[i] ? '<small>'+jobsLink(script.references[i][1],script.references[i][0])+'</small>' : '')+
     '</section>'
   ).join('');
-  return '<details class="episode-script" open><summary>本期口播稿</summary>' + passages +
-    '<p class="spoken-reading">' + escapeHtml(script.reading) + '</p></details>';
+  return renderCaseResearch(key, events) + '<details class="episode-script" open><summary>本期口播稿</summary>' +
+    passages + '<p class="spoken-reading"><b>本站读盘</b>　' + escapeHtml(script.reading) + '</p></details>';
 }
 
 function bindScriptDates(panel) {
