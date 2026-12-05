@@ -117,6 +117,31 @@ function lifeBirth(p) {
     '<p>原站近似式按分钟取整得 <b>'+p.solar+'</b>；NOAA 年角近似交叉计算约 '+p.check+'。出生地采用城市坐标。'+jobsLink(p.birth,'出生资料 · Rodden AA')+' · '+jobsLink('https://www.iana.org/time-zones','历史时区数据库')+' · '+jobsLink('https://gml.noaa.gov/grad/solcalc/solareqns.PDF','NOAA 算式')+'</p></details>';
 }
 
+function episodeScript(key, episodeIndex, events) {
+  const script = podcastEpisodes[key][episodeIndex];
+  const passages = events.map((event, i) =>
+    '<section class="spoken-passage"><button type="button" class="script-date" data-script-date="' +
+    event.when + '" aria-label="对照命盘与史料，' + escapeHtml(event.date) + '">' +
+    escapeHtml(event.date) + ' · 对照命盘与史料</button><p>' +
+    script.sections[i].split('\n\n').map(escapeHtml).join('</p><p>') + '</p>' +
+    (script.references?.[i] ? '<small>'+jobsLink(script.references[i][1],script.references[i][0])+'</small>' : '')+
+    '</section>'
+  ).join('');
+  return '<details class="episode-script" open><summary>本期口播稿</summary>' + passages +
+    '<p class="spoken-reading">' + escapeHtml(script.reading) + '</p></details>';
+}
+
+function bindScriptDates(panel) {
+  panel.querySelectorAll('[data-script-date]').forEach(button => {
+    button.onclick = () => {
+      const date = panel.querySelector('.life-event button[data-date="' + button.dataset.scriptDate + '"]');
+      date.click();
+      date.focus({preventScroll:true});
+      date.scrollIntoView({block:'center'});
+    };
+  });
+}
+
 function renderLifePerson(el,chart,p) {
   const view=lifeView(p);
   const episode=p.episodes[view.episode];
@@ -125,8 +150,10 @@ function renderLifePerson(el,chart,p) {
   el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
     lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
     '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<p>'+p.conclusion+'</p>':'')+
+    episodeScript(p.key,view.episode,episode.map(i=>p.events[i]))+
     '<details><summary>匹配度怎么算</summary><p>八字、紫微各 0–5 分。0 无具体对应，1 泛指，2 主题相关，3 有盘上直接对应，4 多项依据指向同类变化，5 可区分方向与时段。合计乘 10 为主观回顾分。年份或月份不详时不推断具体日期。影像只作资料入口，使用权逐件核实。</p></details>'+
     episode.map(i=>lifeEventCard(p,p.events[i],chart.lifeNotes||{})).join('')+(view.episode===0?renderNatalProfile(p):'');
+  bindScriptDates(el);
   personPicker(el.querySelector('header'));
   const clock=el.querySelector('.person-clock');
   clock.value=view.mode;

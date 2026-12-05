@@ -24,3 +24,9 @@
 .life-head .profile-jump {margin:8px 0 0 8px}
 .life-profile {scroll-margin-top:12px}
 .life-profile a {overflow-wrap:anywhere}
+
+.life-layout .episode-script {margin:14px 0 20px;padding:4px 14px 10px;background:#fffdf8;border:1px solid #dad5c9;border-radius:6px}
+.life-layout .episode-script summary {color:#254c3c}
+.life-layout .episode-script p {font-size:16px;line-height:1.85;margin:4px 0 14px}
+.life-layout .script-date {border:0;background:transparent;color:#315a47;padding:6px 0;text-decoration:underline;cursor:pointer;font-size:13px}
+.life-layout .spoken-reading {border-top:1px solid #dad5c9;padding-top:12px}

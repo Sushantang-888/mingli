@@ -190,6 +190,7 @@ function renderJobsCase(el) {
     '<p>默认两盘同用真太阳时。四柱为乙未、戊寅、丙辰、丁酉；切回钟表时，时柱变为戊戌，紫微亦按戌时重排。</p><p>'+links+'</p></details>'+
     '<h3>四期选题 · 10 个独立事件</h3><nav aria-label="选择分期">'+jobsEpisodes.map((item,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===jobsEpisode)+'">第'+['一','二','三','四'][i]+'期</button>').join('')+'</nav><h3>'+episode.title+'</h3><p>'+episode.intro+'</p>'+
     (jobsEpisode===0 ? '<p>'+ (jobsClock==='solar' ? '酉时盘中，离世时丁酉流月与丁酉时柱伏吟，流年卯冲酉。' : '戌时盘仍有岁月卯酉冲，少了丁酉时柱伏吟这项依据。')+'两盘均见流月天机化忌入本命疾厄宫。八月交班时同属辛卯年，却未见这组月象；2009 年也曾重病，随后仍能复工。据此先把上述组合列为这张盘的健康风险观察点。</p>' : '')+
+    episodeScript('jobs',jobsEpisode,events)+
     '<h3>本期三个事件</h3><details><summary>匹配度怎么算</summary><p>已知史实后的主观估分。八字、紫微各占一半，各按 0–5 分：0 无区分力，1 仅泛指，2 主题相关，3 有具体对应，4 多项依据指向同一变化，5 还可区分方向和时段。两项相加乘 10 得到百分比。分数只评价当前时盘解释该节点的程度。</p></details><p>影像链接供查阅；剪入节目须核对各来源的授权。盘面读法为传统命理的回顾性解释。</p>'+
     events.map(e=>'<details class="life-event" data-id="'+e.when+'" '+(e.when===jobsOpen?'open':'')+'><summary><button type="button" class="life-date" data-date="'+e.when+'" aria-label="定位命盘到'+e.date+'" aria-pressed="false">'+e.date+'</button> '+e.title+' '+jobsFitBadge(e)+'</summary><p>'+e.fact+'</p><p>'+jobsLink(e.source,'史料')+' · '+jobsLink(e.media,e.caption)+'</p>'+
     '<p><b>当事人叙述</b>　'+e.voice+' '+jobsLink(e.account,'出处')+'</p><div class="readings"><p>'+jobsReading(e)+'</p>'+jobsFitReason(e)+'</div>'+
@@ -216,6 +217,7 @@ function renderJobsCase(el) {
     (notes[e.when] ? '<p>我的批注　'+escapeHtml(notes[e.when])+'</p>' : '')
   ).join('');
   el.appendChild(background);
+  bindScriptDates(el);
   personPicker(el.querySelector('header'));
   const picker=el.querySelector('#life-clock');
   picker.value=jobsClock;
