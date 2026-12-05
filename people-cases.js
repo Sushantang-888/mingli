@@ -158,12 +158,3 @@ window.addEventListener('hashchange', () => {
   const chart = loadCharts().find(c=>c.lifeKey===key);
   if (chart) applyChart(chart);
 });
-
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelector('.life-entry').addEventListener('click', () => {
-    if (location.hash === '#jobs') {
-      const chart = loadCharts().find(c => c.lifeKey === 'jobs');
-      if (chart) applyChart(chart);
-    }
-  });
-});
