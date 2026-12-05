@@ -139,7 +139,7 @@ const lifePeople = [
       },
       {
         "date": "1980-10-02",
-        "title": "面对昔日陪练霍姆斯，拳王被迫止步",
+        "title": "阿里输给昔日陪练霍姆斯，14 岁的泰森在看转播",
         "palace": "疾厄",
         "source": {
           "title": "Larry Holmes vs. Muhammad Ali fight at Caesars Palace, Las Vegas, Nevada: panoramic photographs | UNLV Special Collections Portal",
@@ -156,7 +156,12 @@ const lifePeople = [
           2,
           2
         ],
-        "ziwei": "疾厄叠兄弟，眼前是昔日陪练这一层很直观，天府难辨比赛终止。"
+        "ziwei": "疾厄叠兄弟，眼前是昔日陪练这一层很直观，天府难辨比赛终止。",
+        "account": "泰森回忆，教练达马托带他在奥尔巴尼看闭路转播。隔天教练和阿里通电话，泰森有了向阿里许诺的机会。",
+        "accountSource": {
+          "title": "泰森回忆阿里与霍姆斯 · ESNews 访谈",
+          "url": "https://www.dailymotion.com/video/x9eq7h0"
+        }
       },
       {
         "date": "1984",
@@ -183,6 +188,32 @@ const lifePeople = [
           "title": "Lonnie and Muhammad Ali | Parkinson's Disease",
           "url": "https://www.michaeljfox.org/bio/lonnie-and-muhammad-ali"
         }
+      },
+      {
+        "date": "1988-01-22",
+        "when": "1988-01-22",
+        "title": "14 岁时答应替阿里赢回来，21 岁的泰森在第四回合兑现",
+        "palace": "仆役",
+        "fact": "七年多前，阿里输给了自己的昔日陪练霍姆斯。这晚在大西洋城，46 岁的阿里赛前走进拳台，站在霍姆斯对面的是泰森。第四回合 2 分 55 秒，霍姆斯第三次倒地，裁判终止比赛，泰森卫冕。",
+        "source": {
+          "title": "《华盛顿邮报》大西洋城现场战报",
+          "url": "https://www.washingtonpost.com/archive/sports/1988/01/23/tyson-titanic-knocking-out-holmes-in-4th/8baefddf-85d0-4104-92e2-21db4e3def2a/"
+        },
+        "media": {
+          "title": "HBO 当年转播录像 · 赛前介绍与第四回合",
+          "url": "https://www.youtube.com/watch?v=ROqHUypvaQs"
+        },
+        "account": "泰森在 ESNews 访谈约 02:46–04:25 回忆，他十四岁时曾在电话里答应阿里，长大后会替他打赢霍姆斯。他还记得，这场比赛开始前，阿里走到他身旁，又提起那个约定。“复仇”是泰森赋予这场卫冕战的私人意义。",
+        "accountSource": {
+          "title": "泰森回忆阿里与霍姆斯 · ESNews 访谈",
+          "url": "https://www.dailymotion.com/video/x9eq7h0"
+        },
+        "bazi": "当天尚未立春，仍按丁卯年。对庚日主，丁为正官，卯冲时支酉。退役拳王以嘉宾身份重回拳台，与职业身份尚受尊重有宽泛对应。这个冲持续整年，定位不了当晚的约定。",
+        "ziwei": "流年仆役叠本命官禄，适合看一位同行如何回应阿里的拳击生涯。这个组合也适用于普通的赛前致意。第四回合的胜负属于泰森和霍姆斯，不能给阿里的命盘加分。",
+        "scores": [
+          1,
+          2
+        ]
       },
       {
         "date": "1996-07-19",
@@ -262,13 +293,13 @@ const lifePeople = [
       "拳王的身体何时开始不听使唤？",
       "奥运冠军为何甘愿停赛？",
       "被剥夺头衔的人，怎样重新戴上金腰带？",
-      "退役以后，他怎样走到圣火台前？"
+      "泰森为什么说，这场拳是替阿里打的？"
     ],
     "conclusion": "丙申年离世时，癸巳大运与癸巳月同柱；1996 年也是丙年，他却在全世界注视下完成点火。将动作受限、仍能公开活动、最终急性病危分成三件事，才能检验刑冲究竟解释到了哪一步。",
     "episodes": [
       [
+        10,
         9,
-        8,
         7
       ],
       [

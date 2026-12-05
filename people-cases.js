@@ -122,8 +122,8 @@ function renderLifePerson(el,chart,p) {
   const episode=p.episodes[view.episode];
   const options=[['solar','真太阳时 · '+p.solar],['civil','当地出生钟表时']];
   if(p.key==='kurt') options.push(['family','母亲回忆 19:20 · 校正约 18:50']);
-  el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[9].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
-    lifeBirth(p)+'<h3>四期选题 · 10 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
+  el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
+    lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
     '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<p>'+p.conclusion+'</p>':'')+
     '<details><summary>匹配度怎么算</summary><p>八字、紫微各 0–5 分。0 无具体对应，1 泛指，2 主题相关，3 有盘上直接对应，4 多项依据指向同类变化，5 可区分方向与时段。合计乘 10 为主观回顾分。年份或月份不详时不推断具体日期。影像只作资料入口，使用权逐件核实。</p></details>'+
     episode.map(i=>lifeEventCard(p,p.events[i],chart.lifeNotes||{})).join('')+(view.episode===0?renderNatalProfile(p):'');
