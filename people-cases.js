@@ -154,6 +154,10 @@ function renderCaseResearch(research) {
 function episodeScript(key, episodeIndex, events, eventCard) {
   const script = podcastEpisodes[key][episodeIndex];
   const research = caseResearch[key];
+  const firstEpisode = episodeIndex === 0;
+  const reading = '<section class="spoken-reading"><h4>' +
+    (firstEpisode ? '从原局读到离世' : '把三个节点放回命盘') + '</h4><p>' +
+    script.reading.split('\n\n').map(escapeHtml).join('</p><p>') + '</p></section>';
   const episodeNav = events.map(e =>
     '<button class="passage-jump" type="button" data-jump="' + e.when + '"><time>' + escapeHtml(e.date) +
     '</time><span>' + escapeHtml(e.title) + '</span>' + (key === 'jobs' ? jobsFitBadge(e) : '<span class="life-fit">匹配度 ' + variantScore(lifePeopleByKey.get(key),e).total + '%</span>') + '</button>'
@@ -176,7 +180,7 @@ function episodeScript(key, episodeIndex, events, eventCard) {
       '" aria-pressed="false">' + escapeHtml(e.date) + ' · 定位左侧命盘</button><div class="passage-text"><p>' +
       script.sections[i].split('\n\n').map(escapeHtml).join('</p><p>') + '</p></div>' +
       '<div class="passage-citations">' + documentLink + (evidence ? ' · '+jobsLink(evidence[1],evidence[0]) : '') +
-      '</div>' + program + methods + author + eventCard(e) + '</section>';
+      '</div>' + (firstEpisode && i === 0 ? reading : '') + program + methods + author + eventCard(e) + '</section>';
   }).join('');
   const matches = events.filter(e=>research.notes.some(n=>n.dates.includes(e.date))).length;
   const coverage = matches ? '本期三个节点中，有 '+matches+' 个可对照已收节目文字。' :
@@ -185,8 +189,7 @@ function episodeScript(key, episodeIndex, events, eventCard) {
     matches ? '这些节目用访谈或史料讲经历；所核段落未以八字、紫微推演。' : research.overview;
   return '<div class="episode-index" aria-label="本期事件">'+episodeNav+'</div>' +
     '<p class="episode-coverage">' + escapeHtml(coverage + attribution) + '</p><article class="episode-script">' +
-    passages + '<p class="spoken-reading"><b>本站读盘 · 三个节点放在一起看</b><br>' +
-    escapeHtml(script.reading) + '</p></article>' + renderCaseResearch(research);
+    passages + (firstEpisode ? '' : reading) + '</article>' + renderCaseResearch(research);
 }
 
 function bindScriptDates(panel) {
@@ -229,7 +232,7 @@ function renderLifePerson(el,chart,p) {
   el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
     (p.alt ? '<p><b>出生时刻存疑</b>　'+escapeHtml(p.clockNote)+' 匹配度仅评价所选假设下的传统解读。顶部出生栏列示第一种说法，双盘按此处选项计算。</p>' : '')+
     lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
-    '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<details><summary>本期总论与双盘判断</summary><p>'+p.conclusion+'</p></details>':'')+
+    '<h3>'+p.episodeTitles[view.episode]+'</h3>'+
     episodeScript(p.key,view.episode,episode.map(i=>p.events[i]),e=>lifeEventCard(p,e,chart.lifeNotes||{}))+
     '<details><summary>匹配度怎么算</summary><p>八字、紫微各 0–5 分。0 无具体对应，1 泛指，2 主题相关，3 有盘上直接对应，4 多项依据指向同类变化，5 可区分方向与时段。合计乘 10 为主观回顾分。年份或月份不详时不推断具体日期。影像只作资料入口，使用权逐件核实。</p></details>'+
     (view.episode===0?renderNatalProfile(p):'');

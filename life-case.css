@@ -29,7 +29,9 @@
 .life-layout .episode-script summary {color:#254c3c}
 .life-layout .episode-script p {font-size:16px;line-height:1.85;margin:4px 0 14px}
 .life-layout .script-date {border:0;background:transparent;color:#315a47;padding:6px 0;text-decoration:underline;cursor:pointer;font-size:13px}
-.life-layout .spoken-reading {border-top:1px solid #dad5c9;padding-top:12px}
+.life-layout .spoken-reading {margin:18px 0 14px;padding:14px 16px 4px;background:#f1eee6;border-left:3px solid #9b8560}
+.life-layout .spoken-reading h4 {margin:0 0 10px;color:#284735;font-size:18px}
+.life-layout .spoken-reading p {margin:0 0 12px}
 .life-layout .case-research {padding:0 0 12px}
 .case-research h4 {margin:10px 0 2px;font-size:15px}
 .case-research .research-note {margin:10px 0;padding-left:12px;border-left:2px solid #b0bfae}

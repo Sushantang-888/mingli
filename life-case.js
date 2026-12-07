@@ -94,6 +94,14 @@ function jobsFitReason(e) {
   const f = jobsFit[e.when];
   return '<p><b>匹配度依据</b>　八字 '+jobsBaziFit(f)+'/5。'+(jobsClock === 'civil' && f.civilBaziReason || f.reason)+' 紫微 '+f[jobsClock]+'/5。'+f[jobsClock+'Reason']+'</p>';
 }
+function jobsDatedLuck(when) {
+  const birth = jobsBirthInput(1955,2,24,19,15,jobsCase.city);
+  const solar = Solar.fromYmdHms(birth.year,birth.month,birth.day,birth.hour,birth.minute,0);
+  const first = solar.getLunar().getEightChar().getYun(1).getStartSolar();
+  const transition = first.nextYear(50).toYmd();
+  return (when < transition ? '仍在癸酉运' : '已入壬申运') + '，按当前盘约 '+transition+' 交运，左盘按年份列运';
+}
+
 function jobsReading(e) {
   const [y,m,d] = e.when.split('-').map(Number);
   const lunar = Solar.fromYmdHms(y,m,d,12,0,0).getLunar();
@@ -102,6 +110,8 @@ function jobsReading(e) {
   const relation = LunarUtil.SHI_SHEN[dayGan + yearGz[0]];
   const luck = jobsPeriod(e)?.info;
   const period = luck ? luck.label.split('运')[0]+'运' : '起运前';
+  const datedLuck = yearGz === '辛卯' ? jobsDatedLuck(e.when) : '';
+  const heading = datedLuck ? '<b>按日交运</b>　'+datedLuck+'。<br>' : '';
   const h = ASTROLABE.horoscope(e.when);
   const idx = h.yearly.palaceNames.indexOf(e.palace);
   const p = ASTROLABE.palaces[idx];
@@ -115,7 +125,7 @@ function jobsReading(e) {
     return [];
   });
   const extra = contacts.length ? contacts.join('，')+'。' : '';
-  return '<b>八字</b>　'+period+' · '+yearGz+'年。丙日遇'+yearGz[0]+'为'+relation+'。'+extra+'<br>'+escapeHtml(e.baziReading)+
+  return heading+'<b>八字</b>　'+(datedLuck?'年表列':'')+period+' · '+yearGz+'年。丙日遇'+yearGz[0]+'为'+relation+'。'+extra+'<br>'+escapeHtml(e.baziReading)+
     '<br><b>紫微</b>　流年'+e.palace+'宫落本命'+p.name.replace(/宫$/,'')+'宫（'+p.earthlyBranch+'），主星为'+stars+'；本年化权星为'+h.yearly.mutagen[1]+'。'+
     '<br><b>对读</b>　'+e.reading;
 }
@@ -193,9 +203,8 @@ function renderJobsCase(el) {
     '<p>当天为 PST（UTC−8），未实行夏令时。对应 UTC 为 2 月 25 日 03:15。当地标准子午线西经 120°，经度修正 −9 分 40 秒，地方平太阳时 19:05:20。</p>'+
     '<p>原站均时差近似 −13 分 51 秒，得 18:51:29；NOAA 独立近似得 18:51:44。两式均落酉时，距 19:00 约 8 分半。若原始钟表记录偏晚或偏早，应重新计算。</p>'+
     '<p>默认两盘同用真太阳时。四柱为乙未、戊寅、丙辰、丁酉；切回钟表时，时柱变为戊戌，紫微亦按戌时重排。</p><p>'+links+'</p></details>'+
-    '<h3>四期选题 · 10 个独立事件</h3><nav aria-label="选择分期">'+jobsEpisodes.map((item,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===jobsEpisode)+'">第'+['一','二','三','四'][i]+'期</button>').join('')+'</nav><h3>'+episode.title+'</h3><details><summary>本期总论与双盘判断</summary><p>'+episode.intro+'</p>'+
-    (jobsEpisode===0 ? '<p>'+ (jobsClock==='solar' ? '酉时盘中，离世时丁酉流月与丁酉时柱伏吟，流年卯冲酉。' : '戌时盘仍有岁月卯酉冲，少了丁酉时柱伏吟这项依据。')+'两盘均见流月天机化忌入本命疾厄宫。八月交班时同属辛卯年，却未见这组月象；2009 年也曾重病，随后仍能复工。据此先把上述组合列为这张盘的健康风险观察点。</p>' : '')+
-    '</details>'+episodeScript('jobs',jobsEpisode,events,eventCard)+
+    '<h3>四期选题 · 10 个独立事件</h3><nav aria-label="选择分期">'+jobsEpisodes.map((item,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===jobsEpisode)+'">第'+['一','二','三','四'][i]+'期</button>').join('')+'</nav><h3>'+episode.title+'</h3>'+
+    episodeScript('jobs',jobsEpisode,events,eventCard)+
     '<details><summary>匹配度怎么算</summary><p>已知史实后的主观估分。八字、紫微各占一半，各按 0–5 分：0 无区分力，1 仅泛指，2 主题相关，3 有具体对应，4 多项依据指向同一变化，5 还可区分方向和时段。两项相加乘 10 得到百分比。分数只评价当前时盘解释该节点的程度。</p></details><p>影像链接供查阅；剪入节目须核对各来源的授权。盘面读法为传统命理的回顾性解释。</p>';
   el.querySelectorAll('[data-episode]').forEach(btn => btn.onclick = () => {
     jobsEpisode = Number(btn.dataset.episode);
