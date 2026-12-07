@@ -87,6 +87,26 @@ const caseResearchSources = {
   "patti": [
     "Blank on Blank · 帕蒂·史密斯访谈",
     "https://blankonblank.org/interviews/patti-smith-censorship-horses-bob-dylan-poetry/"
+  ],
+  "kobenews": [
+    "志祺七七 · 新闻回顾 EP051 官网口白",
+    "https://blog.simpleinfo.cc/shasha77/weekly-news-review-ep051"
+  ],
+  "lennonlove": [
+    "Blank on Blank · 列侬与洋子谈爱",
+    "https://blankonblank.org/interviews/john-lennon-love/"
+  ],
+  "k272": [
+    "Founders #272 · 传记与北京奥运",
+    "https://www.founderspodcast.com/episodes/272-kobe-bryant-the-life"
+  ],
+  "k273": [
+    "Founders #273 · 科比自己的书",
+    "https://www.founderspodcast.com/episodes/273-kobe-bryant-mamba-mentality"
+  ],
+  "k340": [
+    "Founders #340 · 乔丹与科比",
+    "https://www.founderspodcast.com/episodes/340-michael-jordan-and-kobe-bryant"
   ]
 };
 
@@ -484,6 +504,62 @@ const caseResearch = {
         "story": "保罗·加利科问，她是否以一个美国人的身份谈肯尼迪。她补上了另一层身份：自己也是欧洲一个独立国家元首的妻子。这是格蕾丝在 1965 年怎样理解自己的角色。她还讲到美国的年轻艺术家，整段谈话的对象是肯尼迪。",
         "sources": [
           "graceTape"
+        ]
+      }
+    ]
+  },
+  "kobe": {
+    "overview": "志祺七七新闻回顾 EP051 用一段讲父女遇难，又用两段追问悼念时旧案为何重回公共讨论。 Founders 第272集另用美国男篮的合练和第四节指令讲他的竞争方式。",
+    "notes": [
+      {
+        "dates": [
+          "2020-01-26",
+          "2004-09-01"
+        ],
+        "heading": "新闻节目怎样从事故讲到争议",
+        "depth": "新闻回顾专段；撤诉日另核当日报道",
+        "story": "先说明九人遇难及父女去比赛的行程，再回顾2003年指控，最后讲记者转发旧报道引起的争论。该段落侧重悼念与媒体伦理，没有逐项梳理庭审，也没有拿命盘解释事故。",
+        "sources": [
+          "kobenews"
+        ]
+      },
+      {
+        "dates": [
+          "2008-08-24"
+        ],
+        "heading": "队友什么时候开始跟着他练",
+        "depth": "Founders #272 · 主持人公开节目笔记",
+        "story": "主持人先用训练中扑抢地板球和清晨练球交代他如何影响队友，再讲美国队进入第四节时，科比如何提醒大家把注意力放到眼前一个回合。这里可核的是主持人公开列出的片段，决赛各球的顺序另查全场录像。",
+        "sources": [
+          "k272"
+        ]
+      },
+      {
+        "dates": [],
+        "heading": "他怎样看前辈的比赛录像",
+        "depth": "Founders #272、#273、#340 · 节目索引与公开笔记",
+        "story": "第272集笔记约31分钟讲家中收藏乔丹比赛录像，第273集借科比自己的书谈如何向前辈学习。第340集把两人并讲。库内这三集均缺完整逐字稿，时间标注来自第272集作者的公开笔记。",
+        "sources": [
+          "k272",
+          "k273",
+          "k340"
+        ]
+      }
+    ]
+  },
+  "lennon": {
+    "overview": "Blank on Blank 保留了列侬和洋子共同受访的声音。两人讲如何相处，也把富有主见的伙伴和披头士早期创作联系起来。",
+    "notes": [
+      {
+        "dates": [
+          "1969-03-20",
+          "1969-09-20"
+        ],
+        "heading": "他怎样形容共同生活与共同创作",
+        "depth": "两人原声 · 婚后回顾；退团会议另核",
+        "story": "记者问他们为什么如此亲近。列侬从过去先唱爱、后来才体会歌词谈起，又谈乐队互相激发点子的经验。洋子讲自己遇见他以前对感情的态度。访谈留下了两个人的自述，婚礼和离队会议的日期另查档案，节目未谈八字或紫微。",
+        "sources": [
+          "lennonlove"
         ]
       }
     ]

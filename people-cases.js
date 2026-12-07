@@ -61,6 +61,12 @@ function lifeTime(inputYear,inputMonth,inputDay,hour,minute,city) {
   const person = lifePeople.find(p=>p.city===city && p.year===inputYear && p.month===inputMonth && p.day===inputDay);
   if (!person) return null;
   const mode = lifeView(person).mode;
+  if (person.alt && mode === 'alternative' && CURRENT_CHART?.lifeKey === person.key) {
+    const alt = person.alt;
+    const solarMinute = Math.round(alt.hour*60 + alt.minute + (alt.second || 0)/60 +
+      4*(alt.lng - 15*person.offset) + person.eq);
+    return {year:inputYear,month:inputMonth,day:inputDay,hour:Math.floor(solarMinute/60),minute:solarMinute%60};
+  }
   const correction = mode==='civil' ? 0 : Math.round((person.lng-15*person.offset)*4+person.eq);
   const inputMinute = mode==='family' && person.key==='kurt' ? 20 : minute;
   const at = new Date(Date.UTC(inputYear,inputMonth-1,inputDay,hour,inputMinute+correction));
@@ -80,6 +86,10 @@ function lifeStars(palace) {
 function variantScore(p,e) {
   const view = lifeView(p);
   const alternate = view.mode==='family' || (view.mode==='civil' && ['maradona','hepburn'].includes(p.key));
+  if (view.mode === 'alternative' && e.altScores) {
+    const [bazi, zi] = e.altScores;
+    return {bazi,zi,alternate:false,total:(bazi+zi)*10};
+  }
   const zi = alternate ? e.civilZi : e.scores[1];
   return {bazi:e.scores[0],zi,alternate,total:(e.scores[0]+zi)*10};
 }
@@ -118,7 +128,7 @@ function lifeBirth(p) {
   const fmt=n=>(n>0?'+':'')+n;
   return '<details><summary>出生记录与真太阳时复核</summary><p>'+p.name+' · '+[p.year,p.month,p.day].join('-')+' '+original+'，'+p.city+'，'+signs+Math.abs(p.lng).toFixed(4)+'°。'+p.birthNote+'</p>'+
     '<p>历史时区 '+p.zone+'，当地实际 UTC'+fmt(p.offset)+'，其中夏令时 '+p.dst+' 小时。先从钟表时间扣夏令时，再按标准子午线 '+15*(p.offset-p.dst)+'° 计算经度修正 '+fmt(p.lonAdj)+' 分钟，加均时差 '+fmt(p.eq)+' 分钟。</p>'+
-    '<p>原站近似式按分钟取整得 <b>'+p.solar+'</b>；NOAA 年角近似交叉计算约 '+p.check+'。出生地采用城市坐标。'+jobsLink(p.birth,'出生资料 · Rodden AA')+' · '+jobsLink('https://www.iana.org/time-zones','历史时区数据库')+' · '+jobsLink('https://gml.noaa.gov/grad/solcalc/solareqns.PDF','NOAA 算式')+'</p></details>';
+    '<p>原站近似式按分钟取整得 <b>'+p.solar+'</b>；NOAA 年角近似交叉计算约 '+p.check+'。出生地采用城市坐标。'+jobsLink(p.birth,p.alt ? '出生时刻 · 查看各说法原始出处' : '出生资料 · Rodden AA')+' · '+jobsLink('https://www.iana.org/time-zones','历史时区数据库')+' · '+jobsLink('https://gml.noaa.gov/grad/solcalc/solareqns.PDF','NOAA 算式')+'</p></details>';
 }
 
 function researchLinks(sourceIds) {
@@ -214,9 +224,10 @@ function setLifeLocation(key, episode) {
 function renderLifePerson(el,chart,p) {
   const view=lifeView(p);
   const episode=p.episodes[view.episode];
-  const options=[['solar','真太阳时 · '+p.solar],['civil','当地出生钟表时']];
+  const options=p.alt ? [['solar',p.scenario],['alternative',p.alt.label]] : [['solar','真太阳时 · '+p.solar],['civil','当地出生钟表时']];
   if(p.key==='kurt') options.push(['family','母亲回忆 19:20 · 校正约 18:50']);
   el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2><label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label></header>'+
+    (p.alt ? '<p><b>出生时刻存疑</b>　'+escapeHtml(p.clockNote)+' 匹配度仅评价所选假设下的传统解读。顶部出生栏列示第一种说法，双盘按此处选项计算。</p>' : '')+
     lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
     '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(view.episode===0?'<details><summary>本期总论与双盘判断</summary><p>'+p.conclusion+'</p></details>':'')+
     episodeScript(p.key,view.episode,episode.map(i=>p.events[i]),e=>lifeEventCard(p,e,chart.lifeNotes||{}))+
