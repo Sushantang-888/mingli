@@ -2428,7 +2428,7 @@ function deleteChart(id) {
 
 /* 渲染命例列表 */
 function renderChartList() {
-  var charts = loadCharts().filter(c => c.lifeKey !== "whitney");
+  var charts = loadCharts().filter(c => !retiredLifeCases.has(c.lifeKey));
   var listEl = document.getElementById('chart-list');
   var countEl = document.getElementById('chart-count');
   if (countEl) countEl.textContent = charts.length ? '（共 ' + charts.length + ' 个）' : '';

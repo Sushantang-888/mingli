@@ -1794,290 +1794,6 @@ const lifePeople = [
   {
     "events": [
       {
-        "date": "1952",
-        "title": "《正午》让她进入更广泛的电影观众视野",
-        "palace": "官禄",
-        "source": {
-          "title": "AFI|Catalog",
-          "url": "https://catalog.afi.com/Catalog/PersonDetails/63086"
-        },
-        "media": {
-          "title": "Grace Kelly in High Noon · Grace Kelly Online",
-          "url": "https://www.gracekellyonline.com/filmography/high-noon/"
-        },
-        "when": "1952-07-01",
-        "fact": "她在《正午》中演新婚妻子，角色在临门一刻作出选择。这位年轻演员也开始接到更重要的片约。",
-        "bazi": "壬伤官可对应表演输出，辰与原局酉有合；难从中指认哪部影片。",
-        "scores": [
-          2,
-          2
-        ],
-        "ziwei": "官禄叠命宫廉贞，早期角色塑造公众身份，宫位未必判得出票房。"
-      },
-      {
-        "date": "1954",
-        "title": "希区柯克在《后窗》中让她饰演敢闯险境的女主角",
-        "palace": "官禄",
-        "source": {
-          "title": "Rear Window | Lisa Sneaks Into the Apartment | 65th Anniversary - YouTube",
-          "url": "https://www.youtube.com/watch?v=dbaICo8g88s"
-        },
-        "media": {
-          "title": "Rear Window | Lisa Sneaks Into the Apartment | 65th Anniversary - YouTube",
-          "url": "https://www.youtube.com/watch?v=dbaICo8g88s"
-        },
-        "when": "1954-07-01",
-        "fact": "观众看见衣着优雅的丽莎亲自冒险。那种银幕上可以随时换一种人生的自由，后来成了她做王妃时很难再得到的东西。",
-        "bazi": "甲正财并不专指表演，流年官禄叠福德可提出作品与审美的联系。",
-        "scores": [
-          1,
-          2
-        ],
-        "ziwei": "官禄叠福德破军，表演中的冒险来自剧本，不可等同演员本人性格。"
-      },
-      {
-        "date": "1955-03-30",
-        "title": "凭《乡下姑娘》拿下奥斯卡影后",
-        "palace": "官禄",
-        "source": {
-          "title": "1955 · Academy Awards",
-          "url": "https://www.oscars.org/oscars/ceremonies/1955"
-        },
-        "media": {
-          "title": "Grace Kelly Wins Best Actress: 1955 Oscars - YouTube",
-          "url": "https://www.youtube.com/watch?v=HsE1P9-nZOk"
-        },
-        "when": "1955-03-30",
-        "fact": "拿奖靠的是《乡下姑娘》中的表演。留着领奖录像，就能看到她怎样用极短的话回应荣誉。",
-        "bazi": "乙偏财与奖项联系较弱；把荣誉理解为职业地位提升仍须领奖档案佐证。",
-        "scores": [
-          1,
-          2
-        ],
-        "ziwei": "官禄落田宅天同，月忌天同与公开得奖并不直观吻合。",
-        "account": "她的领奖致辞很短，留存的录像可以直接核对她当时如何回应。",
-        "accountSource": {
-          "title": "Grace Kelly Wins Best Actress: 1955 Oscars - YouTube",
-          "url": "https://www.youtube.com/watch?v=HsE1P9-nZOk"
-        }
-      },
-      {
-        "date": "1955-05",
-        "title": "赴戛纳期间在摩纳哥拍摄照片，第一次见到未来丈夫",
-        "palace": "夫妻",
-        "source": {
-          "title": "The Irish photographer who put Grace Kelly and Prince Rainier at ease in early courtship – The Irish Times",
-          "url": "https://www.irishtimes.com/opinion/an-irish-diary/2026/05/11/the-irish-photographer-who-put-grace-kelly-and-prince-rainier-at-ease-in-early-courtship/"
-        },
-        "media": {
-          "title": "First meeting between the Prince Rainier of Monaco and Grace Kelly at... News Photo - Getty Images",
-          "url": "https://www.gettyimages.co.uk/detail/news-photo/first-meeting-between-the-prince-rainier-of-monaco-and-news-photo/635111828"
-        },
-        "when": "1955-05-15",
-        "fact": "一次约好的摄影访问把她带进王宫。照片留下两人第一次见面的样子；后来发生的求婚不能倒写成当日已决定。",
-        "bazi": "与获奖同年，不能只用乙未断遇伴侣；照片能证实会面，不能证明当刻感情。",
-        "scores": [
-          1,
-          2
-        ],
-        "ziwei": "夫妻叠子女，天梁科可与对外摄影相连，但会面尚不能说明婚约。"
-      },
-      {
-        "date": "1956-04-19",
-        "title": "宗教婚礼全球瞩目，26 岁从好莱坞影后成为王妃",
-        "palace": "夫妻",
-        "source": {
-          "title": "Fit for a Princess | Philadelphia Museum of Art",
-          "url": "https://www.philamuseum.org/exhibitions/fit-for-a-princess-grace-kellys-wedding-dress"
-        },
-        "media": {
-          "title": "Grace Kelly Wedding Anniversary - Princess Grace & Prince Rainier",
-          "url": "https://beyondgracekelly.com/wedding-anniversary/"
-        },
-        "when": "1956-04-19",
-        "fact": "前一天完成民事仪式，4 月 19 日为宗教婚礼。她嫁给雷尼尔三世，职业演员生涯随之停下。",
-        "bazi": "丙官透，丙辛合，女命配偶取象直接；当日丙辰再与日支酉合，紫微流年夫妻亦叠夫妻。",
-        "scores": [
-          4,
-          4
-        ],
-        "ziwei": "流年夫妻叠本命夫妻，婚礼与身份改变相当直接；七杀不能用于定婚姻好坏。",
-        "account": "晚年访谈给出王妃本人声音。与大婚影像对照时要让读者知道它属于后来的回顾。",
-        "accountSource": {
-          "title": "Video Sept. 23, 1982: Grace Kelly's last interview - ABC News",
-          "url": "https://abcnews.com/video/49825653/"
-        }
-      },
-      {
-        "date": "1957-01-23",
-        "title": "长女卡罗琳出生，王妃成为母亲",
-        "palace": "子女",
-        "source": {
-          "title": "Princess Caroline: A look back at Princess Grace of Monaco's daughter through the years",
-          "url": "https://www.hellomagazine.com/royalty/2017012368258/caroline-turns-58-a-look-back-at-the-monaco-princess-through-the-years/"
-        },
-        "media": {
-          "title": "'Grace De Monaco Et Caroline' images and/or videos results page 1 of 2",
-          "url": "https://www.bridgemanimages.com/en-US/image-licensing/grace-de-monaco-et-caroline"
-        },
-        "when": "1957-01-23",
-        "fact": "长女卡罗琳出生，镜头记录了新家庭，也记录一个公国迎来继承人。",
-        "bazi": "一月仍为丙申年。流年子女叠本命子女、天梁化科，子女主题比单拿正官更直接。",
-        "scores": [
-          2,
-          3
-        ],
-        "ziwei": "流年子女叠本命子女，王室子女出生有较强主题对应。"
-      },
-      {
-        "date": "1962",
-        "title": "原本准备回去演希区柯克的《艳贼》，最后放弃复出",
-        "palace": "官禄",
-        "source": {
-          "title": "AFI|Catalog",
-          "url": "https://catalog.afi.com/Film/22380-MARNIE?cxt=filmography"
-        },
-        "media": {
-          "title": "The Troubled Heart of Grace Kelly – Grace&Family",
-          "url": "https://gracenfamily.wordpress.com/1962/10/01/the-troubled-heart-of-grace-kelly/"
-        },
-        "when": "1962-07-01",
-        "fact": "希区柯克希望她主演《艳贼》。计划一度公开，最终影片由别人主演，这才看得出重返片场有多难。",
-        "bazi": "壬伤官可谈想继续表演，寅与原局亥合；她最终没有出演，不能只凭伤官断复出。",
-        "scores": [
-          2,
-          2
-        ],
-        "ziwei": "官禄叠夫妻可对读王妃身份与戏约冲突，是本案有明确证据的一处。"
-      },
-      {
-        "date": "1964",
-        "title": "以母亲和王妃身份成立基金会，帮助住院儿童",
-        "palace": "子女",
-        "source": {
-          "title": "Fondation Princesse Grace - Home",
-          "url": "https://www.fondation-psse-grace.mc/en/"
-        },
-        "media": {
-          "title": "Fondation Princesse Grace - Galerie",
-          "url": "https://www.fondation-psse-grace.mc/fr/galerie.html"
-        },
-        "when": "1964-07-01",
-        "fact": "她把时间投入儿童、文化与慈善事务。应查摩纳哥本地基金会，与后来以她的名字成立的美国基金会区分。",
-        "bazi": "甲正财可看资源投入；主张的受益者是儿童，具体服务须由基金会记录说明。",
-        "scores": [
-          2,
-          2
-        ],
-        "ziwei": "子女叠仆役，儿童与公共服务相遇；基金会范围须以章程为准。"
-      },
-      {
-        "date": "1982-09-13",
-        "title": "驾车途中发生车祸，小女儿也在车上",
-        "palace": "疾厄",
-        "source": {
-          "title": "Princess Grace suffered a stroke while driving her car... - UPI Archives",
-          "url": "https://www.upi.com/amp/Archives/1982/09/16/Princess-Grace-suffered-a-stroke-while-driving-her-car/6412400996800/"
-        },
-        "media": {
-          "title": "Grace Kelly TV Obits, 1982 TV - YouTube",
-          "url": "https://www.youtube.com/watch?v=1RUS2ZjHFnA"
-        },
-        "when": "1982-09-13",
-        "fact": "她驾车时出事，女儿斯泰法妮在车内并幸存。关于司机和病情的报道应追溯医院及见证者。",
-        "bazi": "壬戌年、己酉月，当日己亥与原局巳冲。流月天机化忌落本命疾厄宫，更贴近健康主题。",
-        "scores": [
-          3,
-          3
-        ],
-        "ziwei": "本命疾厄宫有天机，这个月天机化忌；受伤、治疗与离世同在这段时间。"
-      },
-      {
-        "date": "1982-09-14",
-        "title": "受伤次日离世，女儿幸存",
-        "palace": "疾厄",
-        "source": {
-          "title": "Statement on the Death of Princess Grace of Monaco | Ronald Reagan",
-          "url": "https://www.reaganlibrary.gov/archives/speech/statement-death-princess-grace-monaco"
-        },
-        "media": {
-          "title": "Video Sept. 14, 1982: Grace Kelly dies at 52 - ABC News",
-          "url": "https://abcnews.com/video/49817262/"
-        },
-        "when": "1982-09-14",
-        "fact": "车祸次日去世。从两天的日期看，能确定事故先于死亡；公众想象的“童话结局”不能说明医学因果。",
-        "bazi": "与前日共享月忌入疾厄，庚子日与己亥日不同；月盘分不出事故和离世。",
-        "scores": [
-          2,
-          3
-        ],
-        "ziwei": "同一个流月忌入本命疾厄。可解释严重健康事件，不能只靠这项区分事故日和终末日。",
-        "account": "生前最后阶段留存的采访，比事后替她想象临终感受更适合作结。",
-        "accountSource": {
-          "title": "Video Sept. 23, 1982: Grace Kelly's last interview - ABC News",
-          "url": "https://abcnews.com/video/49825653/"
-        }
-      }
-    ],
-    "key": "grace",
-    "en": "Grace Kelly",
-    "name": "格蕾丝·凯利",
-    "id": 190000000007,
-    "year": 1929,
-    "month": 11,
-    "day": 12,
-    "hour": 5,
-    "minute": 31,
-    "gender": 0,
-    "city": "费城",
-    "lng": -75.1667,
-    "zone": "America/New_York",
-    "offset": -5.0,
-    "dst": 0.0,
-    "eq": 15.32,
-    "lonAdj": -0.67,
-    "solar": "05:46",
-    "solarDate": "1929-11-12",
-    "check": "05:46:00",
-    "birth": "https://www.astro.com/astro-databank/Kelly,_Grace",
-    "birthNote": "Steinbrecher 收藏记录注明取得出生证。费城十一月为东部标准时。",
-    "voice": {
-      "title": "Video Sept. 23, 1982: Grace Kelly's last interview - ABC News",
-      "url": "https://abcnews.com/video/49825653/"
-    },
-    "episodeTitles": [
-      "从车祸到离世只隔一天，盘能区分多少？",
-      "影后是怎样从配角走到领奖台的？",
-      "一次摄影访问怎样改变了职业与婚姻？",
-      "离开银幕后还能决定怎样工作吗？"
-    ],
-    "conclusion": "事故与死亡同属壬戌年己酉月，流月天机化忌在本命疾厄宫。己亥日与庚子日虽不同，两日其实是同一次医疗危机的延续，不可算两次独立印证。",
-    "episodes": [
-      [
-        9,
-        8,
-        4
-      ],
-      [
-        0,
-        1,
-        2
-      ],
-      [
-        3,
-        4,
-        5
-      ],
-      [
-        6,
-        7,
-        9
-      ]
-    ]
-  },
-  {
-    "events": [
-      {
         "date": "1976",
         "title": "父母离异，他后来反复谈到童年家庭破裂带来的羞耻感",
         "palace": "父母",
@@ -2713,9 +2429,9 @@ const lifePeople = [
     "clockNote": "酉时的时柱为乙酉，官禄太阴化科、夫妻天机；卯时的时柱为己卯，官禄天同化忌、夫妻天梁。下方宫星随所选口径重排。",
     "episodes": [
       [
-        9,
-        5,
-        8
+        10,
+        4,
+        9
       ],
       [
         0,
@@ -2724,7 +2440,7 @@ const lifePeople = [
       ],
       [
         3,
-        4,
+        5,
         6
       ],
       [
@@ -2734,58 +2450,42 @@ const lifePeople = [
       ]
     ],
     "episodeTitles": [
-      "从离世倒看三周，命盘分得开复出与遇害吗？",
-      "一个利物浦少年怎样走进美国人的客厅？",
-      "同一年里，他结婚、录反战歌、决定离开伙伴",
-      "做了五年父亲，他还想怎样唱下去？"
+      "白天还在谈新唱片，列侬最后想把什么做下去？",
+      "从隐婚到全球爆红，辛西娅和朱利安在他的生活里经历了什么？",
+      "和洋子结婚、对保罗提出离队，披头士究竟在哪一天结束？",
+      "小野洋子分居一年多，列侬与谁生活，又为什么回到家？"
     ],
-    "conclusion": "1980年庚申，同时包含发行新唱片与遇害。1969年也曾因外来伤害住院，随后恢复工作。早晚两盘疾厄宫不同，即使回看这两段遭遇，也不足以把某一时辰判为真，或由命盘预见他人的暴力。",
+    "conclusion": "先比较1969年车祸后复工、1980年十一月夫妇重启唱片、十二月遇害。伤害的来源和结局以实际记录为准。",
     "voice": {
       "title": "Blank on Blank · 列侬与洋子原声",
       "url": "https://blankonblank.org/interviews/john-lennon-love/"
     },
     "events": [
       {
-        "date": "1957-07-06",
-        "when": "1957-07-06",
-        "title": "在教堂游园会遇见保罗，先听他弹一首歌",
-        "palace": "仆役",
-        "fact": "列侬在伍尔顿游园会结识麦卡特尼，后来邀请他加入乐队。",
+        "date": "1962-08-23",
+        "when": "1962-08-23",
+        "title": "与辛西娅登记结婚，成名前先成了家",
+        "palace": "夫妻",
+        "fact": "列侬与已怀孕的辛西娅·鲍威尔在利物浦登记。1963 年 4 月 8 日，长子朱利安出生。婚姻早期，经纪人希望歌迷继续将列侬视为未婚偶像。",
         "source": {
-          "title": "游园会档案、现场照片与相识经过",
-          "url": "https://www.beatlesbible.com/1957/07/06/john-lennon-meets-paul-mccartney/"
+          "title": "辛西娅与列侬登记结婚 · 编年资料",
+          "url": "https://www.beatlesbible.com/1962/08/23/john-lennon-marries-cynthia-powell/"
         },
         "media": {
-          "title": "游园会档案、现场照片与相识经过",
-          "url": "https://www.beatlesbible.com/1957/07/06/john-lennon-meets-paul-mccartney/"
+          "title": "辛西娅的生平与自述 ·《卫报》",
+          "url": "https://www.theguardian.com/music/2015/apr/02/cynthia-lennon"
         },
-        "bazi": "丁酉年与乙酉日同支。排晚盘还与时支酉重合，晨盘则有卯酉冲。两盘都不能直接读出搭档是谁。",
-        "ziwei": "从交友看引荐，从官禄看后来合作。先有见面，作品是往后写出来的。",
-        "scores": [
-          2,
-          2
-        ],
-        "altScores": [
-          2,
-          2
-        ]
-      },
-      {
-        "date": "1958-07-15",
-        "when": "1958-07-15",
-        "title": "母亲茱莉娅死于车祸，他还不到十八岁",
-        "palace": "父母",
-        "fact": "母亲茱莉娅在利物浦遭遇车祸去世，列侬当时十七岁。",
-        "source": {
-          "title": "茱莉娅离世记录",
-          "url": "https://www.beatlesbible.com/1958/07/15/julia-lennon-dies/"
+        "extra": {
+          "title": "辛西娅的生平与自述 ·《卫报》",
+          "url": "https://www.theguardian.com/music/2015/apr/02/cynthia-lennon"
         },
-        "media": {
-          "title": "披头士官网 ·《Julia》作品档案",
-          "url": "https://www.thebeatles.com/julia"
+        "account": "辛西娅在自己的回忆录中记下了登记、家庭与她原先计划的美术教师职业。",
+        "accountSource": {
+          "title": "辛西娅的生平与自述 ·《卫报》",
+          "url": "https://www.theguardian.com/music/2015/apr/02/cynthia-lennon"
         },
-        "bazi": "戊戌年戌与出生年辰冲。家庭环境动荡可作回顾，不能由冲字定位母亲或死因。",
-        "ziwei": "晚盘父母宫破军，晨盘换廉贞。共同的史实放到两张盘上，星名随之改变。",
+        "bazi": "壬寅年戊申月，寅给乙木根气，月申冲岁寅。可用来比较学会承担家庭责任与乐队开始签约这两件事。",
+        "ziwei": "晚盘流年夫妻叠本命兄弟，晨盘叠本命交友。看这一项如何动到同伴、公众身份和家里，史料能分清具体角色。",
         "scores": [
           2,
           2
@@ -2794,91 +2494,95 @@ const lifePeople = [
       {
         "date": "1964-02-09",
         "when": "1964-02-09",
-        "title": "美国人打开电视，在客厅第一次集体看见披头士",
+        "title": "英国的披头士狂热传到美国，约七千三百万人看他们直播",
         "palace": "官禄",
-        "fact": "披头士首次登上美国电视节目《埃德·沙利文秀》。",
+        "fact": "1963 年披头士在英国爆红并参加皇家综艺演出。1964 年 2 月 9 日在美国《埃德·沙利文秀》公开演出，节目方估计有约 7300 万观众。",
         "source": {
-          "title": "节目方 · 1964 年演出与影像",
+          "title": "1964年2月9日演出档案 ·《埃德·沙利文秀》",
           "url": "https://www.edsullivan.com/the-beatles-on-the-ed-sullivan-show-on-february-9-1964/"
         },
         "media": {
-          "title": "节目方 · 1964 年演出与影像",
-          "url": "https://www.edsullivan.com/the-beatles-on-the-ed-sullivan-show-on-february-9-1964/"
+          "title": "披头士官方 · 1964年美国行影像",
+          "url": "https://www.thebeatles.com/beatles-64-0"
         },
-        "bazi": "甲辰年与年支辰重复，辰酉合。可考察同伴关系向外扩大，收视规模仍由转播史说明。",
-        "ziwei": "晚盘官禄太阴化科适合从声誉看。晨盘官禄天同化忌，成名这件事便不能单凭化科成立。",
+        "extra": {
+          "title": "披头士官方 · 1963年皇家综艺演出",
+          "url": "https://www.thebeatles.com/04-november-1963-beatles-royal-command-performance"
+        },
+        "bazi": "甲辰年丙寅月，岁辰重见，牵动原局辰戌轴。丙透、寅给表达一处支撑。具体影响范围以档案与节目收视数据为准。",
+        "ziwei": "晚盘流年官禄叠迁移，成名发生在跨国传播里。晨盘流年官禄叠命宫，也能谈本人身份变化，时代和队友不能略去。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1968-11-08",
+        "when": "1968-11-08",
+        "title": "辛西娅到法院领到离婚暂准令，朱利安由她抚养",
+        "palace": "夫妻",
+        "fact": "伦敦法院于 1968 年 11 月 8 日发出离婚暂准令，辛西娅获得朱利安监护权。能定位到这一天的是暂准令。",
+        "source": {
+          "title": "辛西娅回忆离婚庭审与暂准令",
+          "url": "https://www.beatlesbible.com/1968/11/08/john-and-cynthia-lennon-are-divorced/"
+        },
+        "media": {
+          "title": "辛西娅在伦敦法院 · 当日照片",
+          "url": "https://www.gettyimages.fi/detail/uutiskuva/cynthia-lennon-27-at-law-courts-in-london-friday-8th-uutiskuva/905658596"
+        },
+        "extra": {
+          "title": "辛西娅的生平与自述 ·《卫报》",
+          "url": "https://www.theguardian.com/music/2015/apr/02/cynthia-lennon"
+        },
+        "account": "辛西娅回忆她独自到法院，由当时仍替列侬工作的司机莱斯·安东尼送到法庭。",
+        "accountSource": {
+          "title": "辛西娅的生平与自述 ·《卫报》",
+          "url": "https://www.theguardian.com/music/2015/apr/02/cynthia-lennon"
+        },
+        "bazi": "戊申年癸亥月。晚盘申接近原有酉金，晨盘卯酉仍相冲。可追问婚姻关系与伴侣位置变化，手续由法院确定。",
+        "ziwei": "晚盘流年夫妻叠交友，晨盘叠兄弟。两种宫位都不直接等于离婚。辛西娅到庭与谁获得监护权有具体记载。",
         "scores": [
           2,
           2
-        ],
-        "altScores": [
-          2,
-          1
         ]
       },
       {
         "date": "1969-03-20",
         "when": "1969-03-20",
-        "title": "与小野洋子结婚，两人怎样谈一起生活",
+        "title": "在直布罗陀与小野洋子登记，第二段婚姻选择公开",
         "palace": "夫妻",
-        "fact": "列侬与小野洋子在直布罗陀登记结婚。",
+        "fact": "两人在直布罗陀结婚；次周在阿姆斯特丹以卧床方式进行公开反战活动。",
         "source": {
-          "title": "列侬官网 · 婚礼照片与 Wedding Album",
+          "title": "列侬官方 ·《Wedding Album》婚礼与影像",
           "url": "https://www.johnlennon.com/music/albums/wedding-album/"
         },
         "media": {
-          "title": "列侬官网 · 婚礼照片与 Wedding Album",
+          "title": "列侬官方 ·《Wedding Album》婚礼与影像",
           "url": "https://www.johnlennon.com/music/albums/wedding-album/"
         },
-        "bazi": "己酉流年重见日支酉，传统上日支取夫妻。但这一年另有车祸、退团，同一信号不能包办整年。",
-        "ziwei": "晚盘夫妻天机、晨盘天梁，两种读法都应回到两人的口述核对相处方式。",
+        "bazi": "己酉年丁卯月。晚盘卯冲原局酉，晨盘卯重见而与日支酉冲。新的家庭关系与生活变化都有记录。",
+        "ziwei": "晚盘本命夫妻天机，晨盘天梁。共同计划和照料可分开核对，访谈保留了两人的说法。",
         "scores": [
           3,
-          2
-        ],
-        "account": "夫妻共同受访，说到亲密生活、创作与各有主见的伙伴。",
-        "accountSource": {
-          "title": "Blank on Blank · 列侬与洋子原声",
-          "url": "https://blankonblank.org/interviews/john-lennon-love/"
-        }
-      },
-      {
-        "date": "1969-06-01",
-        "when": "1969-06-01",
-        "title": "新婚夫妻在旅馆房间里，录下一首能让所有人跟唱的歌",
-        "palace": "官禄",
-        "fact": "二人在蒙特利尔的卧床抗议期间录下《Give Peace a Chance》。",
-        "source": {
-          "title": "列侬官网 · 现场录音与创作材料",
-          "url": "https://www.johnlennon.com/music/singles/give-peace-a-chance/"
-        },
-        "media": {
-          "title": "列侬官网 · 现场录音与创作材料",
-          "url": "https://www.johnlennon.com/music/singles/give-peace-a-chance/"
-        },
-        "bazi": "己酉年与婚礼同年，日支再现可以问为何夫妻共同出面，无法分出哪天录音。",
-        "ziwei": "这一节点既有关夫妻宫，也有关官禄。录音成品记录了两人合作的实际方式。",
-        "scores": [
-          2,
           2
         ]
       },
       {
         "date": "1969-07-01",
         "when": "1969-07-01",
-        "title": "苏格兰车祸让一家人住院，也打断了他的录音安排",
+        "title": "苏格兰一家人出车祸，列侬受伤住院后复工",
         "palace": "疾厄",
-        "fact": "列侬一家在苏格兰遭遇车祸，多人入院。",
+        "fact": "列侬与小野洋子、孩子同行时发生车祸，医生为受伤者处理伤口，录音日程被打断。列侬后来恢复工作。",
         "source": {
-          "title": "苏格兰车祸及治疗经过 · 编年档案",
+          "title": "1969年苏格兰车祸 · 日期与伤情",
           "url": "https://www.beatlesbible.com/1969/07/01/john-lennon-crashes-his-car-in-scotland/"
         },
         "media": {
-          "title": "苏格兰车祸及治疗经过 · 编年档案",
+          "title": "1969年苏格兰车祸 · 日期与伤情",
           "url": "https://www.beatlesbible.com/1969/07/01/john-lennon-crashes-his-car-in-scotland/"
         },
-        "bazi": "与婚礼同属己酉年。若用晚盘酉重就断成伤灾，同年三月结婚和六月录音都会成为反例。",
-        "ziwei": "疾厄看伤后功能与恢复，迁移看出行。这些宫位由事故史实选出，不构成道路风险预测。",
+        "bazi": "己酉年庚午月，与三月婚礼、九月退团共享一个流年。受伤只是该年发生的一种变化。",
+        "ziwei": "晚盘本命疾厄武曲化权、天相，晨盘守贪狼。查看身体恢复需要另看诊治与复工记录。",
         "scores": [
           1,
           2
@@ -2887,61 +2591,125 @@ const lifePeople = [
       {
         "date": "1969-09-20",
         "when": "1969-09-20",
-        "title": "在一次内部会议上，他告诉伙伴自己要离开披头士",
+        "title": "列侬先告诉伙伴自己要离队，经理人建议暂时保密",
         "palace": "仆役",
-        "fact": "列侬在内部会议中表示希望退出披头士。",
+        "fact": "列侬在内部会议通知其余成员退团，消息暂未向公众发布。",
         "source": {
-          "title": "退团会议、当事人回忆与日期",
+          "title": "9月20日的退团会议 · 档案与当事人回忆",
           "url": "https://www.beatlesbible.com/1969/09/20/john-lennon-reveals-he-is-leaving-the-beatles/"
         },
         "media": {
-          "title": "退团会议、当事人回忆与日期",
-          "url": "https://www.beatlesbible.com/1969/09/20/john-lennon-reveals-he-is-leaving-the-beatles/"
+          "title": "麦卡特尼项目 · 退团会议双方说法",
+          "url": "https://www.the-paulmccartney-project.com/1969/09/john-lennon-tells-the-other-beatles-hes-leaving-the-band/"
         },
-        "bazi": "己酉年对晨盘有卯酉冲，晚盘则为酉重。两种象都能事后讲分合，不能用此次退团替出生时刻定案。",
-        "ziwei": "在交友宫看搭档的解体，官禄看独立工作的开始。内部表态和公众获知须分开定位。",
-        "scores": [
-          2,
-          2
-        ]
-      },
-      {
-        "date": "1975-10-09",
-        "when": "1975-10-09",
-        "title": "三十五岁生日这天，第二个儿子肖恩出生",
-        "palace": "子女",
-        "fact": "列侬与洋子的儿子肖恩在父亲生日当天出生。",
-        "source": {
-          "title": "PBS《LENNONYC》纪录片年表",
-          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
-        },
-        "media": {
-          "title": "PBS《LENNONYC》纪录片年表",
-          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
-        },
-        "bazi": "乙卯年卯冲乙酉日支，传统上可追问家庭安排改变。具体是迎来孩子，要从家人的记录得知。",
-        "ziwei": "子女宫晚盘七杀、晨盘紫微天相。实际能核查的是出生日期与随后工作节奏改变。",
+        "bazi": "己酉年癸酉月。晚盘两个本命酉再被引动，晨盘见酉冲时支卯。传统可把合作关系重新划分视为此处应事。",
+        "ziwei": "本期用交友问怎样对同伴开口，同时看官禄与合约。两种时辰的紫微位置各异，保密与宣布由会议当事人的回忆核实。",
         "scores": [
           3,
           2
         ]
       },
       {
+        "date": "1970-04-10",
+        "when": "1970-04-10",
+        "title": "披头士解散成头条，共同生意又花数年才正式拆开",
+        "palace": "官禄",
+        "fact": "4 月 10 日报纸据麦卡特尼个人唱片宣传问答报道乐队解体。1970 年底麦卡特尼提起诉讼，1975 年 1 月 9 日合伙关系正式解除。",
+        "source": {
+          "title": "4月10日采访问答与报道 · 档案",
+          "url": "https://www.beatlesbible.com/1970/04/10/paul-mccartney-announces-the-beatles-split/"
+        },
+        "media": {
+          "title": "麦卡特尼提交的宣誓书及列侬手写批注",
+          "url": "https://www.christies.com/en/lot/lot-the-beatles-an-affidavit-filed-by-paul-6573395/"
+        },
+        "extra": {
+          "title": "伦敦高等法院正式解除合伙 · 1975年1月9日",
+          "url": "https://www.beatlesbible.com/1975/01/09/london-high-court-dissolves-beatles-partnership/"
+        },
+        "bazi": "庚戌年庚辰月，庚合乙，戌冲原局辰，也冲当月辰。左盘年表列入己丑，按起运日两案当时仍在戊子。",
+        "ziwei": "流年官禄在晚盘叠父母，晨盘叠疾厄。可联系商约长期牵制。公开消息与法律结案各有独立日期。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1973 秋",
+        "when": "1973-10-01",
+        "title": "与小野洋子开始分居，和庞凤仪开始共同生活",
+        "palace": "夫妻",
+        "fact": "1973 年秋开始分居，约一年半。列侬在这段时期与庞凤仪交往并一度到洛杉矶生活，随后返回纽约录音。《Walls and Bridges》留有庞凤仪的制作协调与朱利安的鼓声。",
+        "source": {
+          "title": "庞凤仪口述与纪录片 ·《卫报》访谈",
+          "url": "https://www.theguardian.com/film/2023/apr/05/lost-weekend-documentary-john-lennon-yoko-ono"
+        },
+        "media": {
+          "title": "列侬官方 ·《Walls and Bridges》照片、录音与人员表",
+          "url": "https://www.johnlennon.com/music/albums/walls-and-bridges/"
+        },
+        "extra": {
+          "title": "庞凤仪口述与纪录片 ·《卫报》访谈",
+          "url": "https://www.theguardian.com/film/2023/apr/05/lost-weekend-documentary-john-lennon-yoko-ono"
+        },
+        "account": "庞凤仪在访谈和纪录片中回顾自己与列侬共同生活的时间，也描述了她与朱利安的关系。",
+        "accountSource": {
+          "title": "庞凤仪口述与纪录片 ·《卫报》访谈",
+          "url": "https://www.theguardian.com/film/2023/apr/05/lost-weekend-documentary-john-lennon-yoko-ono"
+        },
+        "bazi": "己丑运癸丑年，丑重见，可与本命酉半合，放在关系与工作秩序重排上对照。秋季缺精确日期，仅讨论流年。",
+        "ziwei": "两种出生盘的夫妻宫不同。庞凤仪、列侬与洋子的回忆各自支持不同细节，不能用命盘裁定他人动机。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1975 年初",
+        "when": "1975-02-15",
+        "title": "分居约一年半后与小野洋子复合，十月迎来肖恩",
+        "palace": "夫妻",
+        "fact": "两人在 1975 年初恢复共同生活，二月刊出的同期访谈已谈到复合。10 月 9 日肖恩出生。",
+        "source": {
+          "title": "列侬官方 · 1975年2月二人谈复合原访谈",
+          "url": "https://www.johnlennon.com/news/john-lennon-on-the-end-of-the-lost-weekend/"
+        },
+        "media": {
+          "title": "PBS《LENNONYC》纪录片年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "extra": {
+          "title": "PBS《LENNONYC》纪录片年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "account": "列侬与洋子二月接受访问时谈到复合，也回顾两人分开时并未知道何时会再同住。",
+        "accountSource": {
+          "title": "PBS《LENNONYC》纪录片年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "bazi": "复合处于立春附近，节点以 1975 年春代表日期定位，不能据代表日期断月。十月肖恩出生则确属乙卯流年，卯冲日支酉。",
+        "ziwei": "晚盘本命夫妻天机，晨盘天梁。复合、随后成为父亲及减少录音，是三个层次的事实。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
         "date": "1980-11-17",
         "when": "1980-11-17",
-        "title": "五年后重回唱片店，新专辑让两个人轮流开口",
+        "title": "与洋子带着《Double Fantasy》回到唱片业",
         "palace": "官禄",
-        "fact": "二人合录的《Double Fantasy》发行，列侬重启发片生涯。",
+        "fact": "时隔约五年发行新的录音室专辑，由列侬与小野洋子的作品交替组成。",
         "source": {
-          "title": "官方唱片档案与试听",
+          "title": "列侬官方 ·《Double Fantasy》作品与试听",
           "url": "https://www.johnlennon.com/music/albums/double-fantasy/"
         },
         "media": {
-          "title": "官方唱片档案与试听",
+          "title": "列侬官方 ·《Double Fantasy》作品与试听",
           "url": "https://www.johnlennon.com/music/albums/double-fantasy/"
         },
-        "bazi": "庚申年庚与日干乙相合，取合作这一层来问两位作者怎样轮流发声。同一流年也含离世。",
-        "ziwei": "看官禄要先听整张唱片。作者决定再次公开作品，这与三周后的外部伤害是两个问题。",
+        "bazi": "庚寅运、庚申年、丁亥月。申冲运寅，亥合寅，合与冲同有。重启合作要能落实到作者署名和作品。",
+        "ziwei": "晚盘流年官禄叠兄弟，晨盘叠交友。可用来问做唱片期间再次有谁与他共同工作。",
         "scores": [
           2,
           2
@@ -2950,19 +2718,28 @@ const lifePeople = [
       {
         "date": "1980-12-08",
         "when": "1980-12-08",
-        "title": "白天还在谈新唱片，当晚在纽约遇害",
+        "title": "白天还与洋子谈新唱片，当晚在纽约遇害",
         "palace": "迁移",
-        "fact": "列侬白天参与电台访问，当晚在纽约遇害。",
+        "fact": "列侬白天与小野洋子受访，当晚在纽约住处外遇害，年仅四十岁。",
         "source": {
-          "title": "纽约离世记录",
+          "title": "列侬离世日期与消息记录",
           "url": "https://www.beatlesbible.com/1980/12/08/john-lennon-dies/"
         },
         "media": {
-          "title": "RKO 当日电台访谈档案",
+          "title": "遇害当日 RKO 电台受访档案",
           "url": "https://www.beatlesbible.com/1980/12/08/interview-john-lennon-rko-radio-network/"
         },
-        "bazi": "庚申年同时包含复出与遇害。重看1969年车祸后的康复，仅凭岁运对乙木的制合不足以区分两次结局。",
-        "ziwei": "迁移关注归途，疾厄关注伤害。两套出生时刻会排出不同疾厄宫，无法据此推知第三人的行为。",
+        "extra": {
+          "title": "遇害当日 RKO 电台受访档案",
+          "url": "https://www.beatlesbible.com/1980/12/08/interview-john-lennon-rko-radio-network/"
+        },
+        "account": "两人在当天访谈中讨论刚发行的新唱片和公开关注。",
+        "accountSource": {
+          "title": "遇害当日 RKO 电台受访档案",
+          "url": "https://www.beatlesbible.com/1980/12/08/interview-john-lennon-rko-radio-network/"
+        },
+        "bazi": "庚寅运庚申年戊子月，岁申冲运寅，申子辰齐。与三周前仍在同一运年但月柱不同。可回顾处境，无法由合冲证明外部袭击。",
+        "ziwei": "酉盘本命疾厄武曲化权、天相，卯盘贪狼。当天流月天机化忌未直接命中两盘疾厄主星。",
         "scores": [
           1,
           1

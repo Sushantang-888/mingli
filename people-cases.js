@@ -2,6 +2,7 @@
 // representative date is used only to select the year, never to interpret a day.
 const lifePeopleByKey = new Map(lifePeople.map(person => [person.key, person]));
 const lifeViews = new Map();
+const retiredLifeCases = new Set(["whitney","grace"]);
 
 function lifeView(person) {
   if (!lifeViews.has(person.key)) {
@@ -104,7 +105,7 @@ function lifeEventCard(p,e,notes) {
   const horoscope = ASTROLABE.horoscope(e.when,0);
   const annual = ASTROLABE.palaces[horoscope.yearly.palaceNames.indexOf(e.palace)];
   const score = variantScore(p,e);
-  const m = exact ? ' · '+gz.getMonth()+'月 · '+gz.getDay()+'日' : ' · '+(e.date.length===4?'仅定位到年，以年中为参照':'月内日期未定，仅定位流年');
+  const m = exact ? ' · '+gz.getMonth()+'月 · '+gz.getDay()+'日' : ' · '+(e.date.length===4?'仅定位到年，以年中为参照':'日期只确定到范围，仅定位流年');
   const stars = lifeStars(annual);
   const dateCaption=e.date+(e.precision?'（'+e.precision+'）':'');
   const source=lifeLink(e.source,'史料 · '+e.source.title);
@@ -263,7 +264,7 @@ function renderLifePerson(el,chart,p) {
 }
 
 function openRetiredLifeLink() {
-  if (location.hash !== '#whitney') return false;
+  if (!retiredLifeCases.has(location.hash.slice(1))) return false;
   const url = new URL(location.href);
   url.hash = '';
   url.searchParams.delete('episode');

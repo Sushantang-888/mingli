@@ -76,10 +76,6 @@ const caseResearchSources = {
     "EP36 · 08:35 换算演示（乔布斯的结论见视频简介）",
     "https://www.youtube.com/watch?v=obeO43-s6BI&t=515s"
   ],
-  "graceTape": [
-    "Blank on Blank · 格蕾丝 1965 年口述（保罗·加利科访谈）",
-    "https://blankonblank.org/interviews/grace-kelly-on-jfk/"
-  ],
   "scent": [
     "志祺七七 · 香水专题的梦露轶事",
     "https://blog.simpleinfo.cc/shasha77/floral-notes-woody-notes-oriental-notes-how-do-you-know-which-type-ofp-erfume-you-fit-must-read-tips-before-buying"
@@ -483,31 +479,6 @@ const caseResearch = {
       }
     ]
   },
-  "grace": {
-    "overview": "Blank on Blank 有一份格蕾丝本人 1965 年在摩纳哥的访谈节选。她谈肯尼迪，也谈王室母亲怎样看待家门口的镜头。",
-    "notes": [
-      {
-        "dates": [
-          "1957-01-23"
-        ],
-        "heading": "两位母亲的女儿都叫卡罗琳",
-        "depth": "成为母亲后的亲历回忆 · 1965 年录音",
-        "story": "格蕾丝在摩纳哥王宫接受采访，回忆在白宫吃午饭。菜单她还留着，她记得和杰奎琳聊得最投机的却是孩子：两个女儿都叫卡罗琳，杰奎琳为摄影记者总追着孩子拍而烦恼。这段录音给 1957 年长女出生之后的生活补了一幕。采访没有复述分娩，也没有讲命盘。",
-        "sources": [
-          "graceTape"
-        ]
-      },
-      {
-        "dates": [],
-        "heading": "成为王妃后，她用什么身份评价一位美国总统",
-        "depth": "采访人当场追问",
-        "story": "保罗·加利科问，她是否以一个美国人的身份谈肯尼迪。她补上了另一层身份：自己也是欧洲一个独立国家元首的妻子。这是格蕾丝在 1965 年怎样理解自己的角色。她还讲到美国的年轻艺术家，整段谈话的对象是肯尼迪。",
-        "sources": [
-          "graceTape"
-        ]
-      }
-    ]
-  },
   "kobe": {
     "overview": "志祺七七新闻回顾 EP051 用一段讲父女遇难，又用两段追问悼念时旧案为何重回公共讨论。 Founders 第272集另用美国男篮的合练和第四节指令讲他的竞争方式。",
     "notes": [
@@ -552,12 +523,11 @@ const caseResearch = {
     "notes": [
       {
         "dates": [
-          "1969-03-20",
-          "1969-09-20"
+          "1969-03-20"
         ],
         "heading": "他怎样形容共同生活与共同创作",
-        "depth": "两人原声 · 婚后回顾；退团会议另核",
-        "story": "记者问他们为什么如此亲近。列侬从过去先唱爱、后来才体会歌词谈起，又谈乐队互相激发点子的经验。洋子讲自己遇见他以前对感情的态度。访谈留下了两个人的自述，婚礼和离队会议的日期另查档案，节目未谈八字或紫微。",
+        "depth": "两人访谈原声 · 婚后回顾",
+        "story": "节目让列侬和洋子分别解释感情怎样改变自己。列侬提到乐队早年伙伴的交流，洋子说到自己曾对感情灰心。这一段照亮的是他们当时怎样谈共同生活。1969年离队会议和1973年分居另查当事人的回忆。",
         "sources": [
           "lennonlove"
         ]
