@@ -103,6 +103,10 @@ const caseResearchSources = {
   "k340": [
     "Founders #340 · 乔丹与科比",
     "https://www.founderspodcast.com/episodes/340-michael-jordan-and-kobe-bryant"
+  ],
+  "mjVoice": [
+    "Blank on Blank · 迈克尔本人谈舞台与创作",
+    "https://blankonblank.org/interviews/michael-jackson-godliness/"
   ]
 };
 
@@ -533,5 +537,56 @@ const caseResearch = {
         ]
       }
     ]
+  },
+  "diana": {
+    "overview": "志祺七七有官网口白，按成婚、婚姻裂痕、死讯与群众反应推进；法律节点从王室及报道复核。",
+    "notes": [
+      {
+        "dates": [
+          "1981-07-29",
+          "1995-11-20",
+          "1997-08-31"
+        ],
+        "heading": "节目怎样讲婚姻与死讯",
+        "depth": "官网逐字稿",
+        "story": "节目串联婚礼、访谈及去世后群众的反应，适合看观众已经知道哪些情节。正文另跟随戴安娜当时亲自做过的事情。",
+        "sources": [
+          "diana"
+        ]
+      }
+    ]
+  },
+  "mj": {
+    "overview": "档案里有 Blank on Blank 发布的表演者本人访谈。",
+    "notes": [
+      {
+        "dates": [
+          "1982-11-30",
+          "1983-03-25"
+        ],
+        "heading": "从歌手本人听他怎样谈创作",
+        "depth": "本人访谈节选",
+        "story": "原声可以确认他怎样谈自己的工作和舞台。专辑发行日、节目何时录制与播出需查各自的档案。",
+        "sources": [
+          "mjVoice"
+        ]
+      }
+    ]
+  },
+  "jfk": {
+    "overview": "节目库里的 Founders 第4集从父亲约瑟夫·肯尼迪切入，现有目录缺逐字稿。本站时间线主要用肯尼迪图书馆与国家档案馆。",
+    "notes": []
+  },
+  "turing": {
+    "overview": "图灵数字档案提供原论文与通信。以同年代记录和传记对读，避免用剧情电影补动机。",
+    "notes": []
+  },
+  "hawking": {
+    "overview": "霍金留下谈确诊与语音辅助的演讲。剑桥档案能核对手稿、研究与生活，出生钟点仍缺。",
+    "notes": []
+  },
+  "warhol": {
+    "overview": "沃霍尔博物馆的工作室与枪伤档案、MoMA 的作品记录能和 PBS 纪录片入口对读。",
+    "notes": []
   }
 };

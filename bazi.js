@@ -1568,13 +1568,16 @@ function applyChart(chart) {
   document.getElementById('in-year').value = chart.year;
   document.getElementById('in-month').value = chart.month;
   document.getElementById('in-day').value = chart.day;
-  document.getElementById('in-hour').value = chart.hour;
-  document.getElementById('in-minute').value = chart.minute;
+  const timePending = lifePeopleByKey.get(chart.lifeKey)?.timePending;
+  document.getElementById('in-hour').value = timePending ? '' : chart.hour;
+  document.getElementById('in-minute').value = timePending ? '' : chart.minute;
   document.getElementById('in-gender').value = chart.gender;
   document.getElementById('in-city').value = chart.city;
   updateInputSummary();
-  baziPaipan();
-  if (typeof ziweiPaipan === 'function') ziweiPaipan();  // 紫微跟着排
+  if (!timePending) {
+    baziPaipan();
+    if (typeof ziweiPaipan === 'function') ziweiPaipan();
+  }
   renderQuizQuestions(chart);
   refreshGather();
   // 登录状态下，异步从云端拉取该命例批注并合并回填
@@ -1867,6 +1870,7 @@ function renderQuizQuestions(chart) {
   if (!el) return;
   const person = lifePeopleByKey.get(chart?.lifeKey);
   layout.classList.toggle("life-layout", !!person || chart?.lifeKey === "jobs");
+  layout.classList.toggle("life-time-pending", Boolean(person?.timePending));
   layout.querySelector('.life-position')?.remove();
   if (person) {layout.classList.remove('is-quiz');renderLifePerson(el,chart,person);return;}
   if (chart?.lifeKey === "jobs") { renderJobsCase(el); return; }
@@ -2443,7 +2447,8 @@ function renderChartList() {
   charts.forEach(function (c) {
     var genderText = c.gender === 1 ? '乾造' : '坤造';
     var mm = c.minute < 10 ? '0' + c.minute : c.minute;
-    var dateText = c.year + '-' + c.month + '-' + c.day + ' ' + c.hour + ':' + mm;
+    var timeText = lifePeopleByKey.get(c.lifeKey)?.timePending ? '钟点待考' : c.hour + ':' + mm;
+    var dateText = c.year + '-' + c.month + '-' + c.day + ' ' + timeText;
     html += '<div class="chart-item" onclick="applyChartById(' + c.id + ')">';
     html += '<span class="chart-item-name">' + (c.isQuiz ? '<span class="quiz-tag">赛</span>' : '') + c.name + '</span>';
     html += '<span class="chart-item-info">' + genderText + ' · ' + dateText + ' · ' + c.city + '</span>';

@@ -7,10 +7,10 @@ let jobsClock = 'solar';
 let jobsOpen = '2011-10-05';
 let jobsEpisode = linkedLifeEpisode('jobs');
 const jobsEpisodes = [
-  {title:'总论 · 从离世回看，哪一段最不利？', dates:['2011-10-05','2009-09-09','2011-08-24'], intro:'先看离世当天，再拿两次不同的结果来比：换肝后重新上台，同年八月尚能安排交班。初步判断是，壬申运的寅申冲提供长期背景；健康退至低点的那段，还要看短期刑冲是否集中、流月化忌是否同时落到本命疾厄宫。'},
-  {title:'青年 · 被收养的孩子，后来怎样做父亲？', dates:['1972-10-15','1976-04-01','1978-05-17'], intro:'养父母攒钱供他上大学，他一个学期就退学，和伙伴办起苹果。等自己的女儿出生，他却曾否认这段父女关系。学业、创业和当父亲，接连考验他怎样承担承诺。'},
-  {title:'中年 · 被迫离场的人，凭什么回来？', dates:['1985-09-17','1995-11-22','1996-12-20'], intro:'先看他失去苹果后把钱和时间投到了哪里。《玩具总动员》让一笔长期投资有了结果；另一家公司的软件技术，才是苹果请他回来的直接契机。'},
-  {title:'晚年 · 事业登顶之后，身体给他多少时间？', dates:['2007-01-09','2009-09-09','2011-10-05'], intro:'2004 年接受胰腺肿瘤手术后，他仍亲自推出了第一代 iPhone。沿着发布、换肝后复工、最终离世的顺序讲，这一次关注疾病怎样改变他还能做什么。'}
+  {title:'总论 · 从离世回看，哪一段最不利？', dates:['2011-10-05','2004-08-01','2009-09-09','2011-08-24'], intro:'先看离世当天，再拿两次不同的结果来比：换肝后重新上台，同年八月尚能安排交班。初步判断是，壬申运的寅申冲提供长期背景；健康退至低点的那段，还要看短期刑冲是否集中、流月化忌是否同时落到本命疾厄宫。'},
+  {title:'青年 · 被收养的孩子，后来怎样做父亲？', dates:['1972-10-15','1976-04-01','1978-05-17','2005-06-12'], intro:'养父母攒钱供他上大学，他一个学期就退学，和伙伴办起苹果。等自己的女儿出生，他却曾否认这段父女关系。学业、创业和当父亲，接连考验他怎样承担承诺。'},
+  {title:'中年 · 被迫离场的人，凭什么回来？', dates:['1985-09-17','1991-03-18','1995-11-22','1996-12-20'], intro:'先看他失去苹果后把钱和时间投到了哪里。《玩具总动员》让一笔长期投资有了结果；另一家公司的软件技术，才是苹果请他回来的直接契机。'},
+  {title:'晚年 · 事业登顶之后，身体给他多少时间？', dates:['2007-01-09','2009-09-09','2011-08-24','2011-10-05'], intro:'2004 年接受胰腺肿瘤手术后，他仍亲自推出了第一代 iPhone。沿着发布、换肝后复工、最终离世的顺序讲，这一次关注疾病怎样改变他还能做什么。'}
 ];
 jobsOpen = jobsEpisodes[jobsEpisode].dates[0];
 
@@ -189,6 +189,7 @@ function renderJobsCase(el) {
   document.getElementById('quiz-layout').classList.remove('is-quiz');
   const episode = jobsEpisodes[jobsEpisode];
   const events = episode.dates.map(date => jobsEvents.find(e => e.when === date));
+  const selectedStoryCount = new Set(jobsEpisodes.flatMap(item => item.dates)).size;
   const record = CURRENT_CHART;
   const notes = record.lifeNotes || {};
   const links = jobsLink(jobsSources.birth,'出生证出处与城市坐标')+' · '+
@@ -203,7 +204,7 @@ function renderJobsCase(el) {
     '<p>当天为 PST（UTC−8），未实行夏令时。对应 UTC 为 2 月 25 日 03:15。当地标准子午线西经 120°，经度修正 −9 分 40 秒，地方平太阳时 19:05:20。</p>'+
     '<p>原站均时差近似 −13 分 51 秒，得 18:51:29；NOAA 独立近似得 18:51:44。两式均落酉时，距 19:00 约 8 分半。若原始钟表记录偏晚或偏早，应重新计算。</p>'+
     '<p>默认两盘同用真太阳时。四柱为乙未、戊寅、丙辰、丁酉；切回钟表时，时柱变为戊戌，紫微亦按戌时重排。</p><p>'+links+'</p></details>'+
-    '<h3>四期选题 · 10 个独立事件</h3><nav aria-label="选择分期">'+jobsEpisodes.map((item,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===jobsEpisode)+'">第'+['一','二','三','四'][i]+'期</button>').join('')+'</nav><h3>'+episode.title+'</h3>'+
+    '<h3>四期选题 · '+selectedStoryCount+' 个独立事件</h3><nav aria-label="选择分期">'+jobsEpisodes.map((item,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===jobsEpisode)+'">第'+['一','二','三','四'][i]+'期</button>').join('')+'</nav><h3>'+episode.title+'</h3>'+
     episodeScript('jobs',jobsEpisode,events,eventCard)+
     '<details><summary>匹配度怎么算</summary><p>已知史实后的主观估分。八字、紫微各占一半，各按 0–5 分：0 无区分力，1 仅泛指，2 主题相关，3 有具体对应，4 多项依据指向同一变化，5 还可区分方向和时段。两项相加乘 10 得到百分比。分数只评价当前时盘解释该节点的程度。</p></details><p>影像链接供查阅；剪入节目须核对各来源的授权。盘面读法为传统命理的回顾性解释。</p>';
   el.querySelectorAll('[data-episode]').forEach(btn => btn.onclick = () => {

@@ -300,20 +300,24 @@ const lifePeople = [
       [
         10,
         9,
-        7
+        7,
+        6
       ],
       [
         0,
         1,
-        2
+        2,
+        3
       ],
       [
+        2,
         3,
         4,
         5
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -585,20 +589,24 @@ const lifePeople = [
       [
         9,
         8,
-        7
+        7,
+        4
       ],
       [
         0,
         1,
-        2
+        2,
+        4
       ],
       [
         3,
         4,
-        5
+        5,
+        7
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -864,21 +872,25 @@ const lifePeople = [
       [
         9,
         8,
-        5
+        5,
+        3
       ],
       [
         0,
         1,
-        2
+        2,
+        3
       ],
       [
         3,
         4,
-        5
+        5,
+        7
       ],
       [
         6,
         7,
+        8,
         9
       ]
     ]
@@ -1175,20 +1187,24 @@ const lifePeople = [
       [
         9,
         8,
-        7
+        7,
+        6
       ],
       [
         0,
         1,
-        2
+        2,
+        5
       ],
       [
+        2,
         3,
         4,
         5
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -1468,20 +1484,24 @@ const lifePeople = [
       [
         9,
         8,
-        7
+        7,
+        6
       ],
       [
         0,
         1,
-        2
+        2,
+        3
       ],
       [
         3,
         4,
-        5
+        5,
+        6
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -1772,20 +1792,24 @@ const lifePeople = [
       [
         9,
         8,
-        7
+        7,
+        6
       ],
       [
         0,
         1,
-        2
+        2,
+        3
       ],
       [
+        2,
         3,
         4,
         5
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -2083,20 +2107,24 @@ const lifePeople = [
       [
         9,
         8,
-        7
+        7,
+        5
       ],
       [
         0,
         1,
-        2
+        2,
+        3
       ],
       [
         3,
         4,
-        5
+        5,
+        6
       ],
       [
         6,
+        7,
         8,
         9
       ]
@@ -2136,22 +2164,26 @@ const lifePeople = [
       [
         9,
         6,
+        8,
         7
       ],
       [
         0,
         1,
-        3
+        3,
+        5
       ],
       [
         2,
         4,
-        5
+        5,
+        7
       ],
       [
         6,
         8,
-        7
+        7,
+        9
       ]
     ],
     "episodeTitles": [
@@ -2431,19 +2463,23 @@ const lifePeople = [
       [
         10,
         4,
+        7,
         9
       ],
       [
         0,
         1,
-        2
+        2,
+        5
       ],
       [
+        1,
         3,
         5,
         6
       ],
       [
+        2,
         7,
         8,
         9
@@ -2748,5 +2784,1767 @@ const lifePeople = [
     ],
     "check": "17:31:36",
     "solarDate": "1940-10-09"
+  },
+  {
+    "key": "diana",
+    "name": "戴安娜王妃",
+    "en": "Diana, Princess of Wales",
+    "id": 196107010001,
+    "year": 1961,
+    "month": 7,
+    "day": 1,
+    "hour": 19,
+    "minute": 45,
+    "gender": 0,
+    "city": "桑德灵厄姆",
+    "lng": 0.5,
+    "zone": "Europe/London",
+    "birth": "https://www.astro.com/adbvip/adbvip_07_01.htm?nhor=4&pa=nmo",
+    "birthNote": "19:45来自母亲转述及王室新闻秘书助理确认，另有14:00报道。当天用英国夏令时。14:00校正约12:58，距13:00约两分钟，午、未交界敏感。",
+    "birthLabel": "出生资料 · A",
+    "voice": {
+      "title": "PBS · 1995 年《全景》访谈全文",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/interviews/bbc2.html"
+    },
+    "offset": 1.0,
+    "dst": 1.0,
+    "lonAdj": 2.0,
+    "eq": -3.52,
+    "solar": "18:43",
+    "check": "18:43:29",
+    "solarDate": "1961-07-01",
+    "scenario": "母亲口述｜19:45 → 约18:43 酉时",
+    "alt": {
+      "label": "另说｜14:00 → 约12:58 午时（近未时）",
+      "hour": 14,
+      "minute": 0,
+      "lng": 0.5
+    },
+    "clockNote": "19:45来自母亲转述及王室新闻秘书助理确认，另有14:00报道。当天用英国夏令时。14:00校正约12:58，距13:00约两分钟，午、未交界敏感。",
+    "episodeTitles": [
+      "巴黎之前，她刚把自己的生活拿回来多少？",
+      "嫁进王室以后，她怎样把镜头用在自己认定的事上？",
+      "从私下录音到电视采访，她怎样说出婚姻里的事？",
+      "离婚后，她还想把公众的注意力带到哪里？"
+    ],
+    "episodes": [
+      [
+        10,
+        8,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "events": [
+      {
+        "date": "1981-07-29",
+        "when": "1981-07-29",
+        "title": "20 岁嫁给查尔斯，全世界都能看见她",
+        "palace": "夫妻",
+        "source": {
+          "title": "英国王室 · 戴安娜生平、婚姻与子女",
+          "url": "https://www.royal.uk/diana-princess-wales"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "20 岁嫁给查尔斯，全世界都能看见她。",
+        "bazi": "辛酉重见，晚盘原局乙受辛。可读公开身份的制度约束，晨盘缺原酉，夫妻宫也换。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1982-06-21",
+        "when": "1982-06-21",
+        "title": "威廉出生，她第一次做母亲",
+        "palace": "子女",
+        "source": {
+          "title": "英国王室 · 戴安娜生平、婚姻与子女",
+          "url": "https://www.royal.uk/diana-princess-wales"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "威廉出生，她第一次做母亲。",
+        "bazi": "壬戌年，壬印出，戌牵日未。育儿生活开始和增加王位继承人是不同层次。",
+        "ziwei": "看子女宫主题。该人家属的真实处境需由本人材料和家庭档案说明。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1987-04-09",
+        "when": "1987-04-09",
+        "title": "走进艾滋病病房，伸手握住患者的手",
+        "palace": "迁移",
+        "source": {
+          "title": "合众国际社当日报道 · 医院握手",
+          "url": "https://www.upi.com/Archives/1987/04/09/Princess-Diana-shakes-hand-of-AIDS-victim/3199544939200/"
+        },
+        "media": {
+          "title": "ITN 历史影像 · 医院探访",
+          "url": "https://www.youtube.com/watch?v=RgSxFKy_f1Q"
+        },
+        "fact": "走进艾滋病病房，伸手握住患者的手。",
+        "bazi": "丁卯年，卯冲晚盘时支酉而晨盘无此项。同样有真实的公众工作成果。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1992-06",
+        "when": "1992-06-15",
+        "title": "借录音把婚姻经历交给传记作者",
+        "palace": "夫妻",
+        "source": {
+          "title": "PBS · 莫顿传记的来源与争议",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/etc/morton.html"
+        },
+        "media": {
+          "title": "PBS · 黛安娜原声、莫顿与BBC访谈档案",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/etc/script.html"
+        },
+        "fact": "借录音把婚姻经历交给传记作者。",
+        "bazi": "壬申年印透，申带官气。她先把话托付给记录与作者，和公开宣布分居交叉检验。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1992-12-09",
+        "when": "1992-12-09",
+        "title": "首相在下院宣布她与查尔斯分居",
+        "palace": "夫妻",
+        "source": {
+          "title": "英国王室 · 戴安娜生平、婚姻与子女",
+          "url": "https://www.royal.uk/diana-princess-wales"
+        },
+        "media": {
+          "title": "《洛杉矶时报》 · 戴安娜生平时间线",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-sep-01-mn-27956-story.html"
+        },
+        "fact": "首相在下院宣布她与查尔斯分居。",
+        "bazi": "壬申年与莫顿出版同岁，手续由首相说明。不能从共同岁运推出特定月份必分居。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1993-12-03",
+        "when": "1993-12-03",
+        "title": "宣布减少公开活动，争取一点私人生活",
+        "palace": "官禄",
+        "source": {
+          "title": "《洛杉矶时报》 · 戴安娜生平时间线",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-sep-01-mn-27956-story.html"
+        },
+        "media": {
+          "title": "PBS · 黛安娜原声、莫顿与BBC访谈档案",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/etc/script.html"
+        },
+        "fact": "宣布减少公开活动，争取一点私人生活。",
+        "bazi": "癸酉叠晚盘酉，会议公开而活动减少，约束可落在她改变自己的日程。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1995-11-20",
+        "when": "1995-11-20",
+        "title": "在 BBC 电视采访中亲自讲婚姻",
+        "palace": "夫妻",
+        "source": {
+          "title": "PBS · 1995 年《全景》访谈全文",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/interviews/bbc2.html"
+        },
+        "media": {
+          "title": "PBS · 黛安娜原声、莫顿与BBC访谈档案",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/royals/etc/script.html"
+        },
+        "fact": "在 BBC 电视采访中亲自讲婚姻。",
+        "extra": {
+          "title": "戴森调查主要结论 ·《卫报》",
+          "url": "https://www.theguardian.com/media/2021/may/20/a-cover-up-what-the-dyson-report-said-about-the-bbc-and-martin-bashir"
+        },
+        "bazi": "乙亥年乙木透，亥与未向木，能问她在哪里找到说话的力量，访谈过程另核。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1996-08-28",
+        "when": "1996-08-28",
+        "title": "正式离婚，往后自己安排公共工作",
+        "palace": "夫妻",
+        "source": {
+          "title": "英国王室 · 戴安娜生平、婚姻与子女",
+          "url": "https://www.royal.uk/diana-princess-wales"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "正式离婚，往后自己安排公共工作。",
+        "bazi": "丙子年，子冲出生月午，身份和工作安排都有变化，婚姻法律日期由文书确定。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1997-01",
+        "when": "1997-01-15",
+        "title": "去安哥拉，让观众看见地雷留在谁的脚下",
+        "palace": "迁移",
+        "source": {
+          "title": "HALO Trust · 安哥拉探访与地雷行动",
+          "url": "https://www.halotrust.org/news/the-walk-that-changed-the-world/"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "去安哥拉，让观众看见地雷留在谁的脚下。",
+        "bazi": "丁丑与原年丑同，日未受冲。身体暴露的议题由她用公众工作承担。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1997-06",
+        "when": "1997-06-15",
+        "title": "回到伦敦继续推动禁雷，把一张照片做成议题",
+        "palace": "官禄",
+        "source": {
+          "title": "HALO Trust · 安哥拉探访与地雷行动",
+          "url": "https://www.halotrust.org/news/the-walk-that-changed-the-world/"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "回到伦敦继续推动禁雷，把一张照片做成议题。",
+        "bazi": "同是丁丑年，旅行后仍能够进行倡议。卯午时辰选择会改变官禄读法。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1997-08-31",
+        "when": "1997-08-31",
+        "title": "在巴黎车祸后离世，36 岁",
+        "palace": "迁移",
+        "source": {
+          "title": "英国警方调查报告 · 巴黎车祸",
+          "url": "https://downloads.bbc.co.uk/news/nol/shared/bsp/hi/pdfs/14_12_06_diana_report.pdf"
+        },
+        "media": {
+          "title": "戴安娜影像档案 · 婚礼、家庭与公共活动",
+          "url": "https://www.history.com/articles/princess-diana-photos"
+        },
+        "fact": "在巴黎车祸后离世，36 岁。",
+        "bazi": "丁丑岁戊申月，岁丑冲日未，同时也覆盖她能重新工作的月份。道路事故另查。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "key": "mj",
+    "name": "迈克尔·杰克逊",
+    "en": "Michael Jackson",
+    "id": 195808290001,
+    "year": 1958,
+    "month": 8,
+    "day": 29,
+    "hour": 19,
+    "minute": 33,
+    "gender": 1,
+    "city": "加里",
+    "lng": -87.35,
+    "zone": "America/Chicago",
+    "birth": "https://www.astro.com/astro-databank/Jackson%2C_Michael_%281958%29?lang=r&nho2=213",
+    "birthNote": "资料库首列19:33，记作本人转述。另有本人被转引称12:09来自出生证，未见该证原件，旧期资料曾列DD。Gary 当年沿芝加哥的夏令时。两个报时不互证。",
+    "birthLabel": "出生资料 · 有冲突",
+    "voice": {
+      "title": "Blank on Blank · 迈克尔本人谈舞台与创作",
+      "url": "https://blankonblank.org/interviews/michael-jackson-godliness/"
+    },
+    "offset": -5.0,
+    "dst": 1.0,
+    "lonAdj": 10.6,
+    "eq": -0.36,
+    "solar": "18:43",
+    "check": "18:42:22",
+    "solarDate": "1958-08-29",
+    "scenario": "本人报时｜19:33 → 约18:43 酉时",
+    "alt": {
+      "label": "另说｜12:09 → 约11:19 午时",
+      "hour": 12,
+      "minute": 9,
+      "lng": -87.35
+    },
+    "clockNote": "资料库首列19:33，记作本人转述。另有本人被转引称12:09来自出生证，未见该证原件，旧期资料曾列DD。Gary 当年沿芝加哥的夏令时。两个报时不互证。",
+    "episodeTitles": [
+      "排练室里还有下一个动作，他为什么没能站上那座舞台？",
+      "从家里的领唱到全世界都学他的月球漫步",
+      "烧伤、巡演与成家，身体和生活由谁安排？",
+      "在法庭外与排练室之间，他怎样尝试再次登台？"
+    ],
+    "episodes": [
+      [
+        11,
+        4,
+        10,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        7,
+        9,
+        10,
+        11
+      ]
+    ],
+    "events": [
+      {
+        "date": "1969-12-14",
+        "when": "1969-12-14",
+        "title": "11 岁与哥哥们上《埃德·沙利文秀》",
+        "palace": "官禄",
+        "source": {
+          "title": "节目方 · 杰克逊五兄弟初登电视",
+          "url": "https://www.edsullivan.com/the-jackson-5-debut-performance/"
+        },
+        "media": {
+          "title": "节目方 · 杰克逊五兄弟初登电视",
+          "url": "https://www.edsullivan.com/the-jackson-5-debut-performance/"
+        },
+        "fact": "11 岁与哥哥们上《埃德·沙利文秀》。",
+        "bazi": "己酉年酉与晚时酉重见。能对应输出增多，未能给出谁替孩子决定曲目。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1979-08-10",
+        "when": "1979-08-10",
+        "title": "《Off the Wall》发行，开始有了成年的独唱生涯",
+        "palace": "官禄",
+        "source": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "media": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "fact": "《Off the Wall》发行，开始有了成年的独唱生涯。",
+        "bazi": "己未年，土同类增强；当年的商业表现与他自己选择制作伙伴是两回事。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1982-11-30",
+        "when": "1982-11-30",
+        "title": "《Thriller》发行，世界开始认识他自己的声音",
+        "palace": "官禄",
+        "source": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "media": {
+          "title": "迈克尔·杰克逊官方影像 · Thriller",
+          "url": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
+        },
+        "fact": "《Thriller》发行，世界开始认识他自己的声音。",
+        "bazi": "壬戌年，戌叠原局戌，财在天干。市场扩大要看销量与影像后续。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1983-03-25",
+        "when": "1983-03-25",
+        "title": "录节目时跳出月球漫步，几星期后全美看到",
+        "palace": "迁移",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "Blank on Blank · 迈克尔本人谈舞台与创作",
+          "url": "https://blankonblank.org/interviews/michael-jackson-godliness/"
+        },
+        "fact": "录节目时跳出月球漫步，几星期后全美看到。",
+        "bazi": "癸亥年寅亥合、亥亦牵申，回看与原组合同台却转入独演。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1984-01-27",
+        "when": "1984-01-27",
+        "title": "拍百事广告时头皮烧伤，演出开始受伤痛牵制",
+        "palace": "疾厄",
+        "source": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "media": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "fact": "拍百事广告时头皮烧伤，演出开始受伤痛牵制。",
+        "bazi": "立春前仍癸亥岁，亥合寅、害申。两盘对日主扶泄不同，烧伤以病历档案确认。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1987-09-12",
+        "when": "1987-09-12",
+        "title": "从东京开个人世界巡演，办自己的现场",
+        "palace": "官禄",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "迈克尔·杰克逊官方影像 · Thriller",
+          "url": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
+        },
+        "fact": "从东京开个人世界巡演，办自己的现场。",
+        "bazi": "丁卯岁，引动晚盘卯酉冲。变化表现在自己带队面向海外表演。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1993-02-10",
+        "when": "1993-02-10",
+        "title": "向奥普拉谈童年和皮肤变化",
+        "palace": "迁移",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "Blank on Blank · 迈克尔本人谈舞台与创作",
+          "url": "https://blankonblank.org/interviews/michael-jackson-godliness/"
+        },
+        "fact": "向奥普拉谈童年和皮肤变化。",
+        "bazi": "癸酉年酉重，面对不同人解释自己的身体，采访能核准是本人怎么说。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1993-12-22",
+        "when": "1993-12-22",
+        "title": "案件曝光后，第一次把自己的声音送回电视",
+        "palace": "官禄",
+        "source": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "media": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "fact": "案件曝光后，第一次把自己的声音送回电视。",
+        "bazi": "同在癸酉，二月受访与年底声明性质不同。诉讼结论不能交给命理。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1997-02-13",
+        "when": "1997-02-13",
+        "title": "长子出生，聚光灯下第一次做父亲",
+        "palace": "子女",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "fact": "长子出生，聚光灯下第一次做父亲。",
+        "bazi": "丁丑从火印到湿土，家中新生命由出生记录确定。比较两盘子女宫位置。",
+        "ziwei": "看子女宫主题。该人家属的真实处境需由本人材料和家庭档案说明。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "2005-06-13",
+        "when": "2005-06-13",
+        "title": "刑事案各项指控获判无罪，职业生活仍要从头安排",
+        "palace": "官禄",
+        "source": {
+          "title": "CBS 新闻 · 迈克尔·杰克逊时间线",
+          "url": "https://www.cbsnews.com/news/michael-jackson-timeline/"
+        },
+        "media": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "fact": "刑事案各项指控获判无罪，职业生活仍要从头安排。",
+        "bazi": "乙酉官透，酉叠晚时，程序与曝光可作回读；无罪由陪审团裁决确认。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "2009-03-05",
+        "when": "2009-03-05",
+        "title": "在伦敦宣布回归演出，亲自为排练定方向",
+        "palace": "官禄",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "索尼影业 · 2009 年排练影像",
+          "url": "https://www.sonypictures.com/movies/michaeljacksonsthisisit"
+        },
+        "fact": "在伦敦宣布回归演出，亲自为排练定方向。",
+        "bazi": "己丑岁、乙丑运，运行责任增加，包括自己重新排演和实际公众演出之间的时间。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "2009-06-25",
+        "when": "2009-06-25",
+        "title": "伦敦演出尚在排练，在洛杉矶离世",
+        "palace": "疾厄",
+        "source": {
+          "title": "澳大利亚广播公司 · 生平日期与案件经过",
+          "url": "https://www.abc.net.au/news/2011-11-08/key-highlights-in-jacko27s-life-and-death/3651720"
+        },
+        "media": {
+          "title": "索尼影业 · 2009 年排练影像",
+          "url": "https://www.sonypictures.com/movies/michaeljacksonsthisisit"
+        },
+        "fact": "伦敦演出尚在排练，在洛杉矶离世。",
+        "bazi": "己丑重见，午月与丑相害。时盘会改变火土承受方式，死亡仍以司法医疗依据判断。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "key": "jfk",
+    "name": "约翰·F·肯尼迪",
+    "en": "John F. Kennedy",
+    "id": 191705290001,
+    "year": 1917,
+    "month": 5,
+    "day": 29,
+    "hour": 15,
+    "minute": 0,
+    "gender": 1,
+    "city": "布鲁克莱恩",
+    "lng": -71.1167,
+    "zone": "America/New_York",
+    "birth": "https://www.astro.com/astro-databank/Kennedy%2C_John_F.?lang=s&nho2=1041&nhor=1",
+    "birthNote": "15:00主要来自母亲罗斯的出生屋导览录音转引。NPS保留出生屋相关档案。1917年采用东部标准时，出生地按布鲁克莱恩。",
+    "birthLabel": "出生资料 · A",
+    "voice": {
+      "title": "肯尼迪图书馆 · 10 月 22 日讲话与会议记录",
+      "url": "https://microsites.jfklibrary.org/cmc/oct22/index.html"
+    },
+    "offset": -5.0,
+    "dst": 0.0,
+    "lonAdj": 15.53,
+    "eq": 2.74,
+    "solar": "15:18",
+    "check": "15:18:30",
+    "solarDate": "1917-05-29",
+    "episodeTitles": [
+      "达拉斯之前，他靠什么撑住总统这份工作？",
+      "从海上带人回去，到背痛时还想继续工作",
+      "第一次全国电视辩论之后，他怎样承担一个国家的决策？",
+      "古巴危机、民权讲话与家庭丧事，最后一年他能决定什么？"
+    ],
+    "episodes": [
+      [
+        11,
+        3,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "events": [
+      {
+        "date": "1943-08-02",
+        "when": "1943-08-02",
+        "title": "巡逻艇被撞沉，肯尼迪带生还艇员求援",
+        "palace": "疾厄",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 生涯年表",
+          "url": "https://www.jfklibrary.org/sites/default/files/2018-06/JFKpicturebook.pdf"
+        },
+        "fact": "巡逻艇被撞沉，肯尼迪带生还艇员求援。",
+        "bazi": "癸未年未重见日未，辛金在远行处境受约束。获救由全艇与救援记录共同证实。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1947",
+        "when": "1947-07-01",
+        "title": "被诊断有肾上腺功能问题，还在继续公共工作",
+        "palace": "疾厄",
+        "source": {
+          "title": "肯尼迪背痛与手术史研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28693374/"
+        },
+        "media": {
+          "title": "美国国家档案馆 · 肯尼迪传记",
+          "url": "https://www.archives.gov/presidential-libraries/events/centennials/jfk100/bio"
+        },
+        "fact": "被诊断有肾上腺功能问题，还在继续公共工作。",
+        "bazi": "丁亥年亥冲原局双巳。疾病来自身体诊断，盘用于回顾工作负荷而非预测疾病。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1953-09-12",
+        "when": "1953-09-12",
+        "title": "迎娶杰奎琳，参议员的家庭进入镜头",
+        "palace": "夫妻",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 生涯年表",
+          "url": "https://www.jfklibrary.org/sites/default/files/2018-06/JFKpicturebook.pdf"
+        },
+        "fact": "迎娶杰奎琳，参议员的家庭进入镜头。",
+        "bazi": "癸巳年又见巳，结婚当天具体建立了什么家庭关系，由双方记录确定。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1954-10",
+        "when": "1954-10-15",
+        "title": "接受脊背手术，恢复过程一度极险",
+        "palace": "疾厄",
+        "source": {
+          "title": "肯尼迪背痛与手术史研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28693374/"
+        },
+        "media": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "fact": "接受脊背手术，恢复过程一度极险。",
+        "bazi": "甲午年，午与两巳同向火，运寅也可牵午。能对照脊背手术与此后恢复。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1960-09-26",
+        "when": "1960-09-26",
+        "title": "首次电视总统辩论，让选民在客厅里比较两个人",
+        "palace": "官禄",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 1960 年首场电视辩论",
+          "url": "https://www.youtube.com/watch?v=gbrcRKqLSRw"
+        },
+        "fact": "首次电视总统辩论，让选民在客厅里比较两个人。",
+        "bazi": "庚子年、乙酉月，金有同类与酉支。镜头传播与实际竞选成果各有记录。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1960-11-08",
+        "when": "1960-11-08",
+        "title": "险胜尼克松，竞选承诺开始变成待办的公务",
+        "palace": "官禄",
+        "source": {
+          "title": "弗吉尼亚大学米勒中心 · 肯尼迪关键事件",
+          "url": "https://millercenter.org/president/john-f-kennedy/key-events"
+        },
+        "media": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "fact": "险胜尼克松，竞选承诺开始变成待办的公务。",
+        "bazi": "仍是庚子岁，和电视辩论同年，选票结果说明是任职机会落实。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1961-01-20",
+        "when": "1961-01-20",
+        "title": "宣誓就职，把竞选语言交给真实任期",
+        "palace": "官禄",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 生涯年表",
+          "url": "https://www.jfklibrary.org/sites/default/files/2018-06/JFKpicturebook.pdf"
+        },
+        "fact": "宣誓就职，把竞选语言交给真实任期。",
+        "bazi": "立春前仍庚子，岁运主题延续，但授职用实际宣誓日期核。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1961-04-17",
+        "when": "1961-04-17",
+        "title": "猪湾行动失败，总统得亲自承担结果",
+        "palace": "官禄",
+        "source": {
+          "title": "弗吉尼亚大学米勒中心 · 肯尼迪关键事件",
+          "url": "https://millercenter.org/president/john-f-kennedy/key-events"
+        },
+        "media": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "fact": "猪湾行动失败，总统得亲自承担结果。",
+        "bazi": "辛丑岁运重见，丑冲日未，官禄变化既可表现掌权也能表现在任内犯错。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1962-10-22",
+        "when": "1962-10-22",
+        "title": "在全国电视讲话，把古巴导弹危机交给公众听",
+        "palace": "迁移",
+        "source": {
+          "title": "肯尼迪图书馆 · 10 月 22 日讲话与会议记录",
+          "url": "https://microsites.jfklibrary.org/cmc/oct22/index.html"
+        },
+        "media": {
+          "title": "肯尼迪图书馆 · 10 月 22 日讲话与会议记录",
+          "url": "https://microsites.jfklibrary.org/cmc/oct22/index.html"
+        },
+        "fact": "在全国电视讲话，把古巴导弹危机交给公众听。",
+        "bazi": "壬寅年寅冲时申，公共压力可见；行动选择由当时会议、谈判记录检验。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1963-06-11",
+        "when": "1963-06-11",
+        "title": "发表民权电视讲话，把平等提成联邦责任",
+        "palace": "官禄",
+        "source": {
+          "title": "肯尼迪图书馆 · 1963 年民权讲话",
+          "url": "https://www.jfklibrary.org/sites/default/files/2020-06/Investigating%20Kennedys%20Address%20on%20Civil%20Rights.pdf"
+        },
+        "media": {
+          "title": "肯尼迪图书馆 · 1963 年民权讲话",
+          "url": "https://www.jfklibrary.org/sites/default/files/2020-06/Investigating%20Kennedys%20Address%20on%20Civil%20Rights.pdf"
+        },
+        "fact": "发表民权电视讲话，把平等提成联邦责任。",
+        "bazi": "癸卯年，癸为辛金食神，把表达放回民权讲话，具体议案由档案证实。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1963-08-09",
+        "when": "1963-08-09",
+        "title": "早产幼子帕特里克夭折，公开日程外有了家庭丧事",
+        "palace": "子女",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪传记",
+          "url": "https://www.archives.gov/presidential-libraries/events/centennials/jfk100/bio"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 生涯年表",
+          "url": "https://www.jfklibrary.org/sites/default/files/2018-06/JFKpicturebook.pdf"
+        },
+        "fact": "早产幼子帕特里克夭折，公开日程外有了家庭丧事。",
+        "bazi": "与民权讲话同为癸卯年。家人的损失由家庭与医疗记录讲清，不能从岁运混断。",
+        "ziwei": "看子女宫主题。该人家属的真实处境需由本人材料和家庭档案说明。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1963-11-22",
+        "when": "1963-11-22",
+        "title": "达拉斯遇刺，46 岁离世",
+        "palace": "迁移",
+        "source": {
+          "title": "美国国家档案馆 · 肯尼迪生平展览与档案",
+          "url": "https://www.archives.gov/publications/prologue/2017/spring/jfk-100-milestones"
+        },
+        "media": {
+          "title": "肯尼迪总统图书馆 · 生涯年表",
+          "url": "https://www.jfklibrary.org/sites/default/files/2018-06/JFKpicturebook.pdf"
+        },
+        "fact": "达拉斯遇刺，46 岁离世。",
+        "bazi": "癸卯岁、癸亥月亥冲两巳，运丑冲日未。可回看岗位、行程变动，不能解释外部袭击。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "key": "turing",
+    "name": "艾伦·图灵",
+    "en": "Alan Turing",
+    "id": 191206230001,
+    "year": 1912,
+    "month": 6,
+    "day": 23,
+    "hour": 2,
+    "minute": 15,
+    "gender": 1,
+    "city": "伦敦帕丁顿",
+    "lng": -0.1833,
+    "zone": "Europe/London",
+    "birth": "https://www.astro.com/astro-databank/Turing%2C_Alan",
+    "birthNote": "采用资料库标作A的02:15，产地为伦敦帕丁顿的产院，未取得可比对的出生证原件。1912年尚未实施英国夏令时。",
+    "birthLabel": "出生资料 · A",
+    "voice": {
+      "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+      "url": "https://www.turing.org.uk/publications/dnb.html"
+    },
+    "offset": 0.0,
+    "dst": 0.0,
+    "lonAdj": -0.73,
+    "eq": -2.13,
+    "solar": "02:12",
+    "check": "02:12:22",
+    "solarDate": "1912-06-23",
+    "episodeTitles": [
+      "图灵最后能继续做的工作是什么？",
+      "从失去挚友到把一个问题写成可计算的步骤",
+      "战争把数学带进一间不能公开说话的办公室",
+      "从可以公开写问题到在法庭上交代私生活"
+    ],
+    "episodes": [
+      [
+        10,
+        8,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        10
+      ]
+    ],
+    "events": [
+      {
+        "date": "1930-02",
+        "when": "1930-02-15",
+        "title": "少年时代的好友克里斯托弗突然病逝",
+        "palace": "仆役",
+        "source": {
+          "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+          "url": "https://www.turing.org.uk/publications/dnb.html"
+        },
+        "media": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "fact": "少年时代的好友克里斯托弗突然病逝。",
+        "bazi": "庚午年同日柱庚午，冲年子。失去好友由书信记录，不从伏吟指定死亡。",
+        "ziwei": "用交友宫核同事或同伴怎样改变工作，各方的决定另有出处。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1936-11",
+        "when": "1936-11-15",
+        "title": "把可计算的问题写成论文，也给机器定出边界",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥图灵档案 ·《论可计算数》",
+          "url": "https://turingarchive.kings.cam.ac.uk/computable-numbers"
+        },
+        "media": {
+          "title": "剑桥图灵档案 ·《论可计算数》",
+          "url": "https://turingarchive.kings.cam.ac.uk/computable-numbers"
+        },
+        "fact": "把可计算的问题写成论文，也给机器定出边界。",
+        "bazi": "丙子年子冲两午，原局官杀对金的要求和允许公开表达同时成立。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1939-09",
+        "when": "1939-09-15",
+        "title": "战争爆发，去布莱切利园参加秘密工作",
+        "palace": "官禄",
+        "source": {
+          "title": "布莱切利园 · 图灵档案时间线",
+          "url": "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1800.pdf"
+        },
+        "media": {
+          "title": "英国政府通信总部 · 图灵与布莱切利园",
+          "url": "https://www.gchq.gov.uk/information/alan-turing"
+        },
+        "fact": "战争爆发，去布莱切利园参加秘密工作。",
+        "bazi": "己卯年，己印能助庚。工作内容由战争和组织决定，岗位制度有档案。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1941",
+        "when": "1941-07-01",
+        "title": "与同事琼·克拉克订婚，最后解除婚约",
+        "palace": "夫妻",
+        "source": {
+          "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+          "url": "https://www.turing.org.uk/publications/dnb.html"
+        },
+        "media": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "fact": "与同事琼·克拉克订婚，最后解除婚约。",
+        "bazi": "辛巳年，辛同类、巳再添火，能对照共同工作与相处选择，不判他人性取向。",
+        "ziwei": "从本命夫妻和本期可见的对方选择核对关系变化。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1941-10-21",
+        "when": "1941-10-21",
+        "title": "和同事写信争取人员，让秘密工作能按时完成",
+        "palace": "仆役",
+        "source": {
+          "title": "英国国家档案馆 · 1941 年写给丘吉尔的信",
+          "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/a-dramatic-plea-for-churchills-help/"
+        },
+        "media": {
+          "title": "英国政府通信总部 · 图灵与布莱切利园",
+          "url": "https://www.gchq.gov.uk/information/alan-turing"
+        },
+        "fact": "和同事写信争取人员，让秘密工作能按时完成。",
+        "bazi": "使用同一辛巳岁，把能公开写的人手请求和不能公开的具体工作分开。",
+        "ziwei": "用交友宫核同事或同伴怎样改变工作，各方的决定另有出处。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1945",
+        "when": "1945-07-01",
+        "title": "战后加入国家物理实验室，要把设想做成机器",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "media": {
+          "title": "英国政府通信总部 · 图灵与布莱切利园",
+          "url": "https://www.gchq.gov.uk/information/alan-turing"
+        },
+        "fact": "战后加入国家物理实验室，要把设想做成机器。",
+        "bazi": "乙酉年酉助庚，提出设备方案仍需辨资本、同事与审批。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1948",
+        "when": "1948-07-01",
+        "title": "到曼彻斯特大学，把研究带进实际运行的计算机",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "media": {
+          "title": "布莱切利园 · 图灵档案时间线",
+          "url": "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1800.pdf"
+        },
+        "fact": "到曼彻斯特大学，把研究带进实际运行的计算机。",
+        "bazi": "戊子年子再冲出生月日的午。环境变化有新机构与机器可以核。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1950-10",
+        "when": "1950-10-15",
+        "title": "公开发表关于机器与思考的论文",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "media": {
+          "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+          "url": "https://www.turing.org.uk/publications/dnb.html"
+        },
+        "fact": "公开发表关于机器与思考的论文。",
+        "bazi": "庚寅岁寅午可向火。规范性问题和公开论文存在，不能用盘推断读者反馈。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1952-03-31",
+        "when": "1952-03-31",
+        "title": "因与男性的关系被定罪，接受强制治疗作为缓刑条件",
+        "palace": "疾厄",
+        "source": {
+          "title": "英国政府 · 定罪与身后赦免档案",
+          "url": "https://www.gov.uk/government/news/royal-pardon-for-ww2-code-breaker-dr-alan-turing"
+        },
+        "media": {
+          "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+          "url": "https://www.turing.org.uk/publications/dnb.html"
+        },
+        "fact": "因与男性的关系被定罪，接受强制治疗作为缓刑条件。",
+        "bazi": "壬辰岁与庚戌运辰戌冲。官杀与强制处分可作回读，定罪原因为当时法律。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1952-08",
+        "when": "1952-08-15",
+        "title": "定罪之后仍发表形态发生研究",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "media": {
+          "title": "传记作者安德鲁·霍奇斯 · 图灵生平",
+          "url": "https://www.turing.org.uk/publications/dnb.html"
+        },
+        "fact": "定罪之后仍发表形态发生研究。",
+        "bazi": "与定罪仍在同一年，实际还能做研究。不要用一次不利同时否定所有生活领域。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1954-06-07",
+        "when": "1954-06-07",
+        "title": "在家中离世，次日被发现",
+        "palace": "疾厄",
+        "source": {
+          "title": "英国政府 · 定罪与身后赦免档案",
+          "url": "https://www.gov.uk/government/news/royal-pardon-for-ww2-code-breaker-dr-alan-turing"
+        },
+        "media": {
+          "title": "剑桥大学 · 图灵数字档案与生平",
+          "url": "https://turingarchive.kings.cam.ac.uk/about-alan-turing"
+        },
+        "fact": "在家中离世，次日被发现。",
+        "bazi": "甲午岁庚午月，午重触子午冲。两种死因意见见验尸和家属材料，不由时盘裁决。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hawking",
+    "name": "斯蒂芬·霍金",
+    "en": "Stephen Hawking",
+    "id": 194201080001,
+    "year": 1942,
+    "month": 1,
+    "day": 8,
+    "hour": null,
+    "minute": null,
+    "gender": 1,
+    "city": "牛津",
+    "lng": -1.25,
+    "zone": "Europe/London",
+    "birth": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/583098392",
+    "birthNote": "牛津国家传记辞典记载生于 Radcliffe Maternity Home。霍金遗产机构、剑桥生平和传记核到出生日期，仍未找到有出处的钟点。英国当时使用战时 UTC+1。按牛津市经度与均时差，钟表时间换真太阳时约减72分钟，可待原始报时出现再应用。",
+    "birthLabel": "出生资料 · 钟点待考",
+    "voice": {
+      "title": "霍金本人 · 关于疾病与交流的演讲",
+      "url": "https://www.hawking.org.uk/in-words/speeches/speech-1"
+    },
+    "offset": 1.0,
+    "dst": 1.0,
+    "lonAdj": -5.0,
+    "eq": -6.62,
+    "solar": null,
+    "check": null,
+    "solarDate": "1942-01-08",
+    "timePending": true,
+    "episodeTitles": [
+      "不能再用原来的声音讲话，他怎样继续把问题交给别人？",
+      "从刚入学到确诊，他怎样决定继续做研究？",
+      "从黑洞论文到一本普通读者能买到的书",
+      "在病情、家庭与公众生活之间，他怎样安排最后几十年？"
+    ],
+    "episodes": [
+      [
+        10,
+        6,
+        5,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "events": [
+      {
+        "date": "1959",
+        "when": "1959-07-01",
+        "title": "17 岁到牛津读书，最初想做物理",
+        "palace": "学业",
+        "source": {
+          "title": "霍金遗产机构 · 官方传记",
+          "url": "https://www.hawking.org.uk/biography"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "17 岁到牛津读书，最初想做物理。"
+      },
+      {
+        "date": "1962",
+        "when": "1962-07-01",
+        "title": "转到剑桥研究宇宙学，一边学习一边察觉身体变化",
+        "palace": "学业",
+        "source": {
+          "title": "剑桥大学 · 霍金生平与学术档案",
+          "url": "https://www.cam.ac.uk/stories/stephen-hawking"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "转到剑桥研究宇宙学，一边学习一边察觉身体变化。"
+      },
+      {
+        "date": "1963",
+        "when": "1963-07-01",
+        "title": "确诊运动神经元病，未来忽然要重新计算",
+        "palace": "疾厄",
+        "source": {
+          "title": "英国皇家学会 · 霍金生平与研究回顾",
+          "url": "https://doi.org/10.1098/rsbm.2019.0001"
+        },
+        "media": {
+          "title": "霍金本人 · 关于疾病与交流的演讲",
+          "url": "https://www.hawking.org.uk/in-words/speeches/speech-1"
+        },
+        "fact": "确诊运动神经元病，未来忽然要重新计算。"
+      },
+      {
+        "date": "1965",
+        "when": "1965-07-01",
+        "title": "和简结婚，两个人共同安排照护和研究",
+        "palace": "夫妻",
+        "source": {
+          "title": "霍金遗产机构 · 官方传记",
+          "url": "https://www.hawking.org.uk/biography"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "和简结婚，两个人共同安排照护和研究。"
+      },
+      {
+        "date": "1966",
+        "when": "1966-07-01",
+        "title": "完成博士论文，用研究回答早先没能解决的问题",
+        "palace": "学业",
+        "source": {
+          "title": "剑桥大学 · 霍金 1966 年博士论文",
+          "url": "https://www.repository.cam.ac.uk/items/68bed7b6-e2dd-4d95-a207-1c81215e5c78/full"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "完成博士论文，用研究回答早先没能解决的问题。"
+      },
+      {
+        "date": "1974",
+        "when": "1974-07-01",
+        "title": "发表黑洞辐射研究，让黑洞也有了可失去的东西",
+        "palace": "官禄",
+        "source": {
+          "title": "英国皇家学会 · 霍金生平与研究回顾",
+          "url": "https://doi.org/10.1098/rsbm.2019.0001"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "发表黑洞辐射研究，让黑洞也有了可失去的东西。"
+      },
+      {
+        "date": "1985",
+        "when": "1985-07-01",
+        "title": "肺炎后接受气管切开，失去原来的说话方式",
+        "palace": "疾厄",
+        "source": {
+          "title": "霍金本人 · 关于疾病与交流的演讲",
+          "url": "https://www.hawking.org.uk/in-words/speeches/speech-1"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "肺炎后接受气管切开，失去原来的说话方式。"
+      },
+      {
+        "date": "1988",
+        "when": "1988-07-01",
+        "title": "《时间简史》出版，从同行读者走向普通人",
+        "palace": "官禄",
+        "source": {
+          "title": "剑桥大学 · 霍金生平与学术档案",
+          "url": "https://www.cam.ac.uk/stories/stephen-hawking"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "《时间简史》出版，从同行读者走向普通人。"
+      },
+      {
+        "date": "1995",
+        "when": "1995-07-01",
+        "title": "第一段婚姻结束，后来与伊莱恩结婚",
+        "palace": "夫妻",
+        "source": {
+          "title": "霍金家庭与婚姻传记",
+          "url": "https://stephenhawking.co.uk/biography/family-and-personal-life"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "第一段婚姻结束，后来与伊莱恩结婚。"
+      },
+      {
+        "date": "2007-04-26",
+        "when": "2007-04-26",
+        "title": "在抛物线飞行中体验短暂失重",
+        "palace": "迁移",
+        "source": {
+          "title": "霍金生平年表",
+          "url": "https://stephenhawking.co.uk/timeline"
+        },
+        "media": {
+          "title": "剑桥大学 · 霍金生平与学术档案",
+          "url": "https://www.cam.ac.uk/stories/stephen-hawking"
+        },
+        "fact": "在抛物线飞行中体验短暂失重。"
+      },
+      {
+        "date": "2018-03-14",
+        "when": "2018-03-14",
+        "title": "在剑桥家中离世，76 岁",
+        "palace": "疾厄",
+        "source": {
+          "title": "剑桥大学 · 霍金生平与学术档案",
+          "url": "https://www.cam.ac.uk/stories/stephen-hawking"
+        },
+        "media": {
+          "title": "剑桥图书馆 · 霍金书信、手稿与私人档案",
+          "url": "https://www.cam.ac.uk/stories/hawking-archive"
+        },
+        "fact": "在剑桥家中离世，76 岁。"
+      }
+    ]
+  },
+  {
+    "key": "warhol",
+    "name": "安迪·沃霍尔",
+    "en": "Andy Warhol",
+    "id": 192808060001,
+    "year": 1928,
+    "month": 8,
+    "day": 6,
+    "hour": 6,
+    "minute": 30,
+    "gender": 1,
+    "city": "匹兹堡",
+    "lng": -80,
+    "zone": "America/New_York",
+    "birth": "https://www.astro.com/astro-databank/Warhol%2C_Andy",
+    "birthNote": "08-06由迟报出生证明与学校记录支持。06:30来自传记转引，兄长仅确认日期。当天匹兹堡用东部夏令时，校正约05:05，距寅卯交界不到5分钟，暂按卯盘对读。",
+    "birthLabel": "出生资料 · B",
+    "voice": {
+      "title": "安迪·沃霍尔博物馆 · 本人对身体的关注",
+      "url": "https://www.warhol.org/my-perfect-imperfect-body/"
+    },
+    "offset": -4.0,
+    "dst": 1.0,
+    "lonAdj": -20.0,
+    "eq": -5.43,
+    "solar": "05:05",
+    "check": "05:03:55",
+    "solarDate": "1928-08-06",
+    "clockNote": "08-06由迟报出生证明与学校记录支持。06:30来自传记转引，兄长仅确认日期。当天匹兹堡用东部夏令时，校正约05:05，距寅卯交界不到5分钟，暂按卯盘对读。",
+    "episodeTitles": [
+      "枪伤那次活下来了，为什么最后一次手术成了终点？",
+      "一个画商业插图的人，怎样让超市货架进入画廊？",
+      "工厂里聚来许多人，被枪击以后他怎样改变工作？",
+      "从杂志到和巴斯奎特一起创作，晚年他还想做什么？"
+    ],
+    "episodes": [
+      [
+        10,
+        6,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "events": [
+      {
+        "date": "1949",
+        "when": "1949-07-01",
+        "title": "从匹兹堡到纽约，先靠商业插图谋生",
+        "palace": "官禄",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "PBS《美国大师》 · 沃霍尔纪录片档案",
+          "url": "https://www.pbs.org/wnet/americanmasters/andy-warhol-a-documentary-film/44/"
+        },
+        "fact": "从匹兹堡到纽约，先靠商业插图谋生。",
+        "bazi": "己丑岁丑冲出生未，确有迁居；能不能谋生要看订单。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1952",
+        "when": "1952-07-01",
+        "title": "在纽约举办个人展览，开始争取自己的署名空间",
+        "palace": "官禄",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "斯德哥尔摩现代美术馆 · 生平与作品",
+          "url": "https://www.modernamuseet.se/en/stockholm/exhibitions/andy-warhol-other-voices-other-rooms/a-biography/"
+        },
+        "fact": "在纽约举办个人展览，开始争取自己的署名空间。",
+        "bazi": "壬辰年辰在岁重，再看商业收入能否支持他去办一次个人展。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1962-07-09",
+        "when": "1962-07-09",
+        "title": "金宝汤罐头首次集中展出，画廊像一排超市货架",
+        "palace": "官禄",
+        "source": {
+          "title": "纽约现代艺术博物馆 · 金宝汤罐头与展览",
+          "url": "https://www.moma.org/calendar/exhibitions/1517"
+        },
+        "media": {
+          "title": "纽约现代艺术博物馆 · 金宝汤罐头与展览",
+          "url": "https://www.moma.org/calendar/exhibitions/1517"
+        },
+        "fact": "金宝汤罐头首次集中展出，画廊像一排超市货架。",
+        "bazi": "壬寅年寅重见日寅，艺术场域变动，结果是罐头以组画出现。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1962",
+        "when": "1962-07-01",
+        "title": "在梦露去世后反复印她的脸，选择让图像自己变化",
+        "palace": "官禄",
+        "source": {
+          "title": "纽约现代艺术博物馆 · 金色玛丽莲·梦露",
+          "url": "https://www.moma.org/collection/works/79737"
+        },
+        "media": {
+          "title": "纽约现代艺术博物馆 · 金色玛丽莲·梦露",
+          "url": "https://www.moma.org/collection/works/79737"
+        },
+        "fact": "在梦露去世后反复印她的脸，选择让图像自己变化。",
+        "bazi": "同在壬寅年，连续图像是同一年的另一项选择，制作日期只有年。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1964",
+        "when": "1964-07-01",
+        "title": "在纽约工作室聚起“工厂”，创作变成多人协作",
+        "palace": "仆役",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "PBS《美国大师》 · 沃霍尔纪录片档案",
+          "url": "https://www.pbs.org/wnet/americanmasters/andy-warhol-a-documentary-film/44/"
+        },
+        "fact": "在纽约工作室聚起“工厂”，创作变成多人协作。",
+        "bazi": "甲辰岁加强木土原有关系，工作由一人桌面进入多人安排。",
+        "ziwei": "用交友宫核同事或同伴怎样改变工作，各方的决定另有出处。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1966",
+        "when": "1966-07-01",
+        "title": "把地下丝绒乐队带进演出，让图像和音乐同台",
+        "palace": "迁移",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "PBS《美国大师》 · 沃霍尔纪录片档案",
+          "url": "https://www.pbs.org/wnet/americanmasters/andy-warhol-a-documentary-film/44/"
+        },
+        "fact": "把地下丝绒乐队带进演出，让图像和音乐同台。",
+        "bazi": "丙午岁，午与寅向火，作品形式靠团队演出才成立。",
+        "ziwei": "看迁移如何对应外部活动和工作范围，外因用独立资料核查。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1968-06-03",
+        "when": "1968-06-03",
+        "title": "在工作室遭枪击，活下来后身体长期受影响",
+        "palace": "疾厄",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 1968 年枪击档案",
+          "url": "https://www.warhol.org/timecapsule/andy-warhols-time-capsule-21/time-capsule-21-factory-shooting/"
+        },
+        "media": {
+          "title": "安迪·沃霍尔博物馆 · 1968 年枪击档案",
+          "url": "https://www.warhol.org/timecapsule/andy-warhols-time-capsule-21/time-capsule-21-factory-shooting/"
+        },
+        "fact": "在工作室遭枪击，活下来后身体长期受影响。",
+        "bazi": "戊申年申冲原局日寅，癸亥运牵寅。需要治疗与开工的时间先用医院和馆藏核。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1969",
+        "when": "1969-07-01",
+        "title": "与同事创办《Interview》，把对话做成新的工作",
+        "palace": "官禄",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "PBS《美国大师》 · 沃霍尔纪录片档案",
+          "url": "https://www.pbs.org/wnet/americanmasters/andy-warhol-a-documentary-film/44/"
+        },
+        "fact": "与同事创办《Interview》，把对话做成新的工作。",
+        "bazi": "己酉年，酉冲卯时假设。创作工作从房间转向纸媒，并非枪伤的危害消失。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1982-10",
+        "when": "1982-10-15",
+        "title": "认识巴斯奎特，后来开始在同一张画布上工作",
+        "palace": "仆役",
+        "source": {
+          "title": "布兰特基金会 · 沃霍尔与巴斯奎特",
+          "url": "https://www.brantfoundation.org/wp-content/uploads/2023/07/PressRelease_BasquiatWarhol_BrantFoundation_101923.pdf"
+        },
+        "media": {
+          "title": "布兰特基金会 · 沃霍尔与巴斯奎特",
+          "url": "https://www.brantfoundation.org/wp-content/uploads/2023/07/PressRelease_BasquiatWarhol_BrantFoundation_101923.pdf"
+        },
+        "fact": "认识巴斯奎特，后来开始在同一张画布上工作。",
+        "bazi": "壬戌年戌冲年辰，建立新合作同时改变画布控制的方式。",
+        "ziwei": "用交友宫核同事或同伴怎样改变工作，各方的决定另有出处。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1987-01",
+        "when": "1987-01-15",
+        "title": "《最后的晚餐》系列在米兰展出，仍在重新处理旧图像",
+        "palace": "官禄",
+        "source": {
+          "title": "Dia 艺术基金会 · 沃霍尔《最后的晚餐》",
+          "url": "https://www.diaart.org/exhibition/exhibitions-projects/andy-warhol-the-last-supper-portraits-exhibition"
+        },
+        "media": {
+          "title": "Dia 艺术基金会 · 沃霍尔《最后的晚餐》",
+          "url": "https://www.diaart.org/exhibition/exhibitions-projects/andy-warhol-the-last-supper-portraits-exhibition"
+        },
+        "fact": "《最后的晚餐》系列在米兰展出，仍在重新处理旧图像。",
+        "bazi": "月度资料不能用代表日断日柱；展览仍在恢复工作一侧，和几周后病重分开。",
+        "ziwei": "用官禄对读工作权限与职责，具体结果以档案确定。",
+        "scores": [
+          2,
+          2
+        ]
+      },
+      {
+        "date": "1987-02-22",
+        "when": "1987-02-22",
+        "title": "胆囊手术后在纽约离世",
+        "palace": "疾厄",
+        "source": {
+          "title": "安迪·沃霍尔博物馆 · 生平年表与馆藏",
+          "url": "https://www.warhol.org/andy-warhols-life/"
+        },
+        "media": {
+          "title": "安迪·沃霍尔博物馆 · 本人对身体的关注",
+          "url": "https://www.warhol.org/my-perfect-imperfect-body/"
+        },
+        "fact": "胆囊手术后在纽约离世。",
+        "bazi": "丁卯岁壬寅月，重见原局木势，运丑冲未。术后病况以报告为准。",
+        "ziwei": "先核本命疾厄，再看事件日期的流年与流月。疾病经过依医史或传记说明。",
+        "scores": [
+          2,
+          1
+        ]
+      }
+    ]
   }
 ];
