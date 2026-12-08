@@ -180,8 +180,9 @@ function episodeScript(key, episodeIndex, events, eventCard) {
   const research = caseResearch[key];
   const firstEpisode = episodeIndex === 0;
   const person = lifePeopleByKey.get(key);
-  const reading = '<section class="spoken-reading"><h4>' +
-    (person?.timePending ? '核到的时间与史料' : firstEpisode ? '从原局读到离世' : '把四个节点放回命盘') + '</h4><p>' +
+  const overviewTitle = person?.living ? '从原局看人生转折' : '从原局读到离世';
+  const readingTitle = person?.timePending ? '核到的时间与史料' : firstEpisode ? overviewTitle : '把四个节点放回命盘';
+  const reading = '<section class="spoken-reading"><h4>' + readingTitle + '</h4><p>' +
     script.reading.split('\n\n').map(escapeHtml).join('</p><p>') + '</p></section>';
   const episodeNav = events.map(e =>
     '<button class="passage-jump" type="button" data-jump="' + e.when + '"><time>' + escapeHtml(e.date) +
@@ -268,7 +269,8 @@ function renderLifePerson(el,chart,p) {
   const episode=p.episodes[view.episode];
   const options=p.alt ? [['solar',p.scenario],['alternative',p.alt.label]] : [['solar','真太阳时 · '+p.solar],['civil','当地出生钟表时']];
   if(p.key==='kurt') options.push(['family','母亲回忆 19:20 · 校正约 18:50']);
-  el.innerHTML='<header class="life-head"><small>人物命例 / '+p.year+'—'+p.events[p.events.length - 1].when.slice(0,4)+'</small><h2>'+p.name+'</h2>'+(p.timePending ? '<p>出生钟点待考 · 史料命例</p>' : '<label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label>')+'</header>'+
+  const years = p.living ? p.year + ' 年生' : p.year + '—' + p.events[p.events.length - 1].when.slice(0,4);
+  el.innerHTML='<header class="life-head"><small>人物命例 / '+years+'</small><h2>'+p.name+'</h2>'+(p.timePending ? '<p>出生钟点待考 · 史料命例</p>' : '<label>双盘口径　<select class="person-clock">'+options.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select></label>')+'</header>'+
     (p.clockNote ? '<p><b>出生时刻存疑</b>　'+escapeHtml(p.clockNote)+' 匹配度仅评价所选假设下的传统解读。顶部出生栏列示第一种说法，双盘按此处选项计算。</p>' : '')+
     lifeBirth(p)+'<h3>四期选题 · '+p.events.length+' 个独立事件</h3><nav aria-label="选择分期">'+p.episodes.map((ep,i)=>'<button type="button" class="life-date" data-episode="'+i+'" aria-pressed="'+(i===view.episode)+'">第'+'一二三四'[i]+'期</button>').join('')+'</nav>'+
     '<h3>'+p.episodeTitles[view.episode]+'</h3>'+(p.timePending ? '<p class="life-position" role="status"></p>' : '')+

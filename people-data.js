@@ -1,5 +1,380 @@
 const lifePeople = [
   {
+    "key": "yoko",
+    "en": "Yoko Ono",
+    "name": "小野洋子",
+    "id": 193302182030,
+    "living": true,
+    "year": 1933,
+    "month": 2,
+    "day": 18,
+    "hour": 20,
+    "minute": 30,
+    "gender": 0,
+    "city": "东京",
+    "lng": 139.76666666666668,
+    "zone": "Asia/Tokyo",
+    "offset": 9,
+    "dst": 0,
+    "eq": -14.44,
+    "lonAdj": 19.07,
+    "solar": "20:35",
+    "solarDate": "1933-02-18",
+    "check": "20:34:56",
+    "birth": "https://www.astro.com/astro-databank/Ono%2C_Yoko?lang=j&nho2=2&pa=nmo",
+    "birthNote": "Astro-Databank 按东京 20:30 入录，Rodden A 标为回忆来源。原始出生证明和具体出生地址尚待核实；东京市区经度取来源所列 139°46′E。",
+    "birthLabel": "Astro-Databank · Rodden A（回忆）",
+    "voice": {
+      "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+      "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+    },
+    "episodes": [
+      [
+        9,
+        0,
+        6,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "episodeTitles": [
+      "总论｜她怎样面对两次家庭断裂",
+      "成名前｜想象食物的人，后来把剪刀交给观众",
+      "公开关系｜她从画廊走进镜头，女儿却退出日常",
+      "再做自己的作品｜从家里的新生儿到冰岛的一束光"
+    ],
+    "events": [
+      {
+        "date": "1945",
+        "when": "1945-07-01",
+        "title": "空袭疏散，姐弟俩饿着肚子互报菜单",
+        "palace": "父母",
+        "source": {
+          "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+          "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+        },
+        "media": {
+          "title": "The New Yorker · 小野洋子艺术与生平采访",
+          "url": "https://www.newyorker.com/magazine/2022/06/20/yoko-onos-art-of-defiance"
+        },
+        "fact": "东京的战时空袭和食物短缺让她与弟弟前往乡间。她后来回忆，挨饿时两人会躺下来，轮流报出想象中的菜。只有年份进入命盘，七月日期只用于选格。",
+        "bazi": "乙卯运再遇乙酉年，原局的卯酉冲得到两路呼应。能读到居所和家庭日常的改变，疏散的原因要从战争和配给史里找。",
+        "ziwei": "流年父母叠迁移，适合回看她跟随家人换地方。它也可对应普通搬迁，不能给疏散单独定象。",
+        "scores": [
+          3,
+          3
+        ],
+        "account": "她回忆过仰卧望天、与弟弟在空中互换菜单的场景。",
+        "accountSource": {
+          "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+          "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+        }
+      },
+      {
+        "date": "1960-12-18",
+        "when": "1960-12-18",
+        "title": "在自己租的阁楼里，她和作曲家办起演出",
+        "palace": "仆役",
+        "source": {
+          "title": "MoMA 展览图录 · 阁楼首场与演出表",
+          "url": "https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3218/MoMA_YokoOno_PREVIEW.pdf#page=13"
+        },
+        "media": {
+          "title": "MoMA 录音导览 · 钱伯斯街阁楼",
+          "url": "https://www.moma.org/audio/playlist/15/369"
+        },
+        "fact": "1960 年 12 月 18 日，她与拉蒙特·扬在纽约钱伯斯街的阁楼办起系列演出。首场是泰瑞·詹宁斯的钢琴和萨克斯。房间既是她自己的空间，也是不同创作者能彼此听见的地方。系列延续至 1961 年。",
+        "bazi": "丁巳运的丁食神与庚子年透出的正官并见，原局时干还有丙伤官。可问她怎样用自己的场地设定演出规则。子与日支卯有刑，凭这一点不能给合作关系定吉凶。",
+        "ziwei": "流年仆役叠本命父母，有紫微、七杀。把它用来提问谁负责组织、谁决定场地如何使用，比由星曜判断她获得了哪位贵人具体。",
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "date": "1963-08-03",
+        "when": "1963-08-03",
+        "title": "女儿京子出生，她在艺术生活之外开始当母亲",
+        "palace": "子女",
+        "source": {
+          "title": "古根海姆毕尔巴鄂美术馆 · 小野洋子生平",
+          "url": "https://www.guggenheim-bilbao.eus/en/the-collection/artists/yoko-ono"
+        },
+        "media": {
+          "title": "The New Yorker · 小野洋子艺术与生平采访",
+          "url": "https://www.newyorker.com/magazine/2022/06/20/yoko-onos-art-of-defiance"
+        },
+        "fact": "京子是她与安东尼·考克斯的女儿。把生日单独放出来，八年后才能讲清母女失联之前，已经有怎样一段共同生活。",
+        "bazi": "癸卯年和日支卯同字，丁巳运食神透，己未月又把甲寅、乙卯旁的财星带出。可以问生育后她把时间和照料如何分配。卯的伏吟也会出现在其他家庭变动里。",
+        "ziwei": "癸年使贪狼化忌，本命贪狼就在子女宫，流年子女另叠天同、太阴所在的财帛。生年这组信号同时包含新增责任与联系；由忌断日后的失联会把八年内的变化折叠成一个结果。",
+        "scores": [
+          3,
+          3
+        ],
+        "extra": {
+          "title": "佩姬·古根海姆美术馆 · 早期个人经历",
+          "url": "https://www.guggenheim-venice.it/en/art/artists/yoko-ono/"
+        }
+      },
+      {
+        "date": "1964-07-20",
+        "when": "1964-07-20",
+        "title": "京都《切片》首演，把剪刀交到观众手里",
+        "palace": "官禄",
+        "source": {
+          "title": "MoMA ·《切片》作品记录",
+          "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/yoko-ono-cut-piece-1964/"
+        },
+        "media": {
+          "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+          "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+        },
+        "fact": "京都首演在 1964 年 7 月 20 日。节目常引用的近景出自 1965 年纽约卡内基独奏厅，Getty 也收录了 1964 年东京场照片。三场日期分开标注。",
+        "bazi": "丁巳运食神透出，甲辰年又见劫财，辰冲原局时支戌。按时柱看表达的出口，这次她决定的是作品规则，观众决定每一下如何剪。辰戌冲能支持对工作方式改动的阅读，无法单独认出作品形式。 辛未月、庚午日，庚正官透而日支午接寅、戌。规则在当天被公开执行，火势也使原来的表达方式放大。",
+        "ziwei": "流年官禄叠本命官禄，两处共用同一无主星宫，对宫夫妻见太阳与巨门。先确认作品公开、观众参与，别把对宫夫妻字样套成此时遇见列侬。",
+        "scores": [
+          4,
+          3
+        ],
+        "account": "Getty 把她的访谈与两位艺术家对演出录像的不同读法放在一起。",
+        "accountSource": {
+          "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+          "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+        },
+        "extra": {
+          "title": "小野洋子档案 · 京都首演场次与日期",
+          "url": "https://www.flickr.com/photos/yokoonoofficial/2892799120/in/photostream/"
+        }
+      },
+      {
+        "date": "1966-11",
+        "when": "1966-11-15",
+        "title": "在伦敦布展，来参观的人是列侬",
+        "palace": "仆役",
+        "source": {
+          "title": "MoMA · 伦敦展厅与 Indica 作品档案",
+          "url": "https://www.moma.org/audio/playlist/15/379"
+        },
+        "media": {
+          "title": "Getty《一处相遇的地方》· 录音与逐字稿",
+          "url": "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+        },
+        "fact": "小野洋子以艺术家身份在伦敦 Indica 画廊布展，列侬来参观。讲天花板上的作品需要如何阅读，再讲参观者是谁。PBS 年表列 11 月 9 日，传记作者戴维·谢夫的叙述指向 7 日，故按月定位。",
+        "bazi": "丙午年，丙伤官重见时干，午与本命寅、戌成火势。对她而言，扎眼的是作品和表达一起被放大。火势也能落在普通创作高产上，不能定某个人会进门。",
+        "ziwei": "流年仆役叠本命疾厄，见天府。社交上发生了接触，但单凭叠宫无法区分一次普通结识与日后的伴侣关系，所以此处紫微分低。",
+        "scores": [
+          4,
+          1
+        ],
+        "extra": {
+          "title": "传记作者戴维·谢夫 · 另一种相遇日期的记载",
+          "url": "https://www.davidsheff.com/news/2025/3/24/how-yoko-ono-met-john-lennon-at-a-solo-exhibition-in-1966"
+        }
+      },
+      {
+        "date": "1969-03-25",
+        "when": "1969-03-25",
+        "title": "婚礼五天后，她和列侬请记者进蜜月卧室",
+        "palace": "迁移",
+        "source": {
+          "title": "约翰·列侬官网 · 婚礼与阿姆斯特丹床上和平行动",
+          "url": "https://www.johnlennon.com/music/albums/wedding-album/"
+        },
+        "media": {
+          "title": "约翰·列侬官网 · 阿姆斯特丹现场照片与和平行动史料",
+          "url": "https://www.johnlennon.com/music/albums/wedding-album/"
+        },
+        "fact": "3 月 20 日在直布罗陀结婚，3 月 25 日开始在阿姆斯特丹接受采访。日期定位的是行动开幕；节目里常用的蒙特利尔素材来自五月。",
+        "bazi": "戊午运午与原局寅、戌形成火势；己酉年、丁卯月，让原局卯酉冲在年与月两边再次可见。做法极公开，两人把蜜月的位置改成可以接待媒体的工作现场。",
+        "ziwei": "迁移叠本命兄弟，见天相；写作中用来问两人如何把外界请进私人关系。这个盘面不能区别家庭事件和行动艺术，区别来自访问与录像。",
+        "scores": [
+          4,
+          2
+        ],
+        "account": "夫妇接受霍华德·史密斯采访时各自谈过怎样走到一起；节目含 1969 年蒙特利尔通话。",
+        "accountSource": {
+          "title": "Blank on Blank · 列侬与小野洋子访谈录音与文字",
+          "url": "https://blankonblank.org/interviews/john-lennon-love/"
+        }
+      },
+      {
+        "date": "1971",
+        "when": "1971-07-01",
+        "title": "监护权争议后，京子被父亲带走",
+        "palace": "子女",
+        "source": {
+          "title": "The New Yorker · 小野洋子艺术与生平采访",
+          "url": "https://www.newyorker.com/magazine/2022/06/20/yoko-onos-art-of-defiance"
+        },
+        "media": {
+          "title": "美国国家记者俱乐部 · 争取京子探视的档案",
+          "url": "https://www.press.org/newsroom/npc-history-john-and-yoko"
+        },
+        "fact": "在监护冲突中，考克斯带京子离开，小野洋子多年无法维持日常联系。现有链接对具体经过的交代不同，采用所能核实的年份。",
+        "bazi": "辛为七杀，年支亥与月令寅相合，又与日支卯有半合，戊午运还在引动时柱一侧。辛透兼有原局酉根，用来问亲子日常何时受外部裁决左右。辛亥同样可以应在其他压力，盘面不能确认一方行动。",
+        "ziwei": "流年子女叠本命官禄，辛年文昌忌。亲子问题走到公开程序中，可作一层对照。本命武曲、贪狼化忌在子女，落到具体失联仍要靠史料。",
+        "scores": [
+          3,
+          3
+        ],
+        "extra": {
+          "title": "The New Yorker 1972 年现场报道 · 夫妇为京子争取探视",
+          "url": "https://www.newyorker.com/magazine/1972/12/09/poetic-larks-bid-bald-eagle-welcome-swan-of-liverpool"
+        }
+      },
+      {
+        "date": "1973 秋",
+        "when": "1973-10-01",
+        "title": "她与列侬分居，三个当事人的说法留下不同侧面",
+        "palace": "夫妻",
+        "source": {
+          "title": "PBS American Masters · 列侬纽约时期年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "media": {
+          "title": "《卫报》· 庞凤仪谈分居期间的经历",
+          "url": "https://www.theguardian.com/film/2023/apr/05/lost-weekend-documentary-john-lennon-yoko-ono"
+        },
+        "fact": "他们自 1973 年秋分居，列侬和庞凤仪共同生活过一段时间。列侬后来称这段时间是自己的“失落周末”；分居对小野洋子和庞凤仪各自意味着什么，得分别找她们的叙述。",
+        "bazi": "癸丑年，丑与原局酉半合金，且丑与运支午见害。以乙卯日主为中心，关系面可以往日常磨损、分住讨论；按年只能看结构，不能把十月一日代表值当成分居当天。",
+        "ziwei": "夫妻叠本命疾厄见天府。癸年巨门化权又回到本命夫妻宫。可以问两人如何公开表述正在发生的事。论结果仍需双方材料，庞凤仪的讲法也占一席。",
+        "scores": [
+          3,
+          3
+        ],
+        "account": "庞凤仪回忆了与列侬同行及小野洋子参与其间的部分。",
+        "accountSource": {
+          "title": "《卫报》· 庞凤仪谈分居期间的经历",
+          "url": "https://www.theguardian.com/film/2023/apr/05/lost-weekend-documentary-john-lennon-yoko-ono"
+        },
+        "extra": {
+          "title": "约翰·列侬官网 · 列侬回忆结束分居",
+          "url": "https://www.johnlennon.com/news/john-lennon-on-the-end-of-the-lost-weekend/"
+        }
+      },
+      {
+        "date": "1975-10-09",
+        "when": "1975-10-09",
+        "title": "夫妻重聚之后，儿子肖恩出生",
+        "palace": "子女",
+        "source": {
+          "title": "PBS American Masters · 列侬纽约时期年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "media": {
+          "title": "约翰·列侬官网 · 家庭年表",
+          "url": "https://www.johnlennon.com/about/"
+        },
+        "fact": "夫妻当年已复合，肖恩在 10 月 9 日出生，和列侬同一天生日。讲家里谁照顾孩子、创作怎样暂停或调整，不用孩子的出生给婚姻补写一个大团圆。",
+        "bazi": "乙卯流年重见日柱，丙戌月重见时柱，原局卯戌关系再次出现在日、时对应的位置。可用来复核伴侣与子女怎样同时进入日常。重复并不规定这个变化会让人开心还是为难。",
+        "ziwei": "流年子女叠本命财帛、天同与太阴在位，同年太阴化忌。拿来观察精力和生活分配有依据；不能据此推她对某一个孩子的感情。",
+        "scores": [
+          4,
+          3
+        ]
+      },
+      {
+        "date": "1980-12-08",
+        "when": "1980-12-08",
+        "title": "白天两人还在谈新唱片，晚上她突然失去伴侣",
+        "palace": "夫妻",
+        "source": {
+          "title": "PBS American Masters · 列侬纽约时期年表",
+          "url": "https://www.pbs.org/wnet/americanmasters/lennonyc-timeline-of-major-events/1708/"
+        },
+        "media": {
+          "title": "RKO · 遇害当天的夫妇录音与访谈文字",
+          "url": "https://www.beatlesbible.com/1980/12/08/interview-john-lennon-rko-radio-network/"
+        },
+        "fact": "两人为《Double Fantasy》接受 RKO 访问。同一天夜里列侬在纽约住处外遇害。把白天两人的声音保留下来，让后来发生的事和这段日常在听觉上相遇。",
+        "bazi": "己未运，未与原局卯半合木；庚申年，庚为正官，与乙合而未必化，申冲原局月令寅。戊子月子卯刑及乙卯日伏吟把动处推进日支。能说这一天小野的伴侣关系受到突然改写，不能从她的盘推出另一人遇害。",
+        "ziwei": "流年夫妻叠本命福德，庚年天同化忌落本命财帛。把年宫用来观察她的共同生活和内在安顿，比拿来复述现场经过合适。这一天的影像不作替代目击。",
+        "scores": [
+          4,
+          3
+        ],
+        "account": "RKO 录音里，两人仍在说唱片和创作，适合作为事发前的本人声音。",
+        "accountSource": {
+          "title": "RKO · 遇害当天的夫妇录音与访谈文字",
+          "url": "https://www.beatlesbible.com/1980/12/08/interview-john-lennon-rko-radio-network/"
+        }
+      },
+      {
+        "date": "1981-06-12",
+        "when": "1981-06-12",
+        "title": "她把那副染血的眼镜放在自己的唱片封面上",
+        "palace": "官禄",
+        "source": {
+          "title": "约翰·列侬官网 ·《Season of Glass》封面与唱片档案",
+          "url": "https://www.johnlennon.com/music/with-yoko-ono/season-of-glass/"
+        },
+        "media": {
+          "title": "约翰·列侬官网 ·《Season of Glass》封面与唱片档案",
+          "url": "https://www.johnlennon.com/music/with-yoko-ono/season-of-glass/"
+        },
+        "fact": "《Season of Glass》于 1981 年 6 月 12 日在美国发行，英国是 6 月 8 日。纽约生活线以美国发行日定位。封面把列侬遇害时戴的眼镜与水杯放在一起，城市在窗外。",
+        "bazi": "辛酉年，七杀辛透并得酉根，酉又冲日支卯；己未运仍与卯呼应。时干丙伤官与辛见合，要看相合与对立如何同时发生。她亲自用作品决定公开何种形象，正好与上一年外界决定了什么形成对照。 美国发行当日辛酉与年柱同，甲午月的午则与寅戌呼应。此时卯受冲、火也有出口，所见的两个动向和单纯论丧不同。",
+        "ziwei": "流年官禄叠本命子女，武曲同贪狼生年忌。这条可讨论家庭失去如何进入可见的作品；同样结构不足以说明该照片来自哪件往事。",
+        "scores": [
+          4,
+          3
+        ],
+        "extra": {
+          "title": "UPI · 1981 年 6 月的唱片报道",
+          "url": "https://www.upi.com/Archives/1981/06/07/Yoko-Ono-releases-first-album-since-Lennons-death/2835360734400/"
+        },
+        "account": "她在唱片内页回忆，开口时嗓子发紧，后来想到可以替同样说不出话的人唱。",
+        "accountSource": {
+          "title": "约翰·列侬官网 ·《Season of Glass》封面与唱片档案",
+          "url": "https://www.johnlennon.com/music/with-yoko-ono/season-of-glass/"
+        }
+      },
+      {
+        "date": "2007-10-09",
+        "when": "2007-10-09",
+        "title": "列侬生日，她在冰岛点亮自己构想的和平塔",
+        "palace": "福德",
+        "source": {
+          "title": "雷克雅未克市政府 · 《想象和平塔》点灯日期",
+          "url": "https://reykjavik.is/en/imagine-peace-tower"
+        },
+        "media": {
+          "title": "《想象和平塔》揭幕实录、照片与小野洋子致辞",
+          "url": "https://www.imaginepeacetower.com/unveiling/"
+        },
+        "fact": "在雷克雅未克附近的维泽岛，《想象和平塔》揭幕。她出席并致辞。作品后来按季节和纪念日点灯，从列侬生日到遇害日是其中一个固定时段。",
+        "bazi": "辛酉运又见丁亥年，丁食神透，亥可与原局月令寅合、与卯有半合；庚戌月和丙子日有金、火相见。辛酉运也会引出卯酉冲，此处对应把私人纪念移到公共空间，不能只因见冲就说再次失去。",
+        "ziwei": "流年福德叠本命子女，丁年巨门化忌在本命夫妻。可讨论一段关系如何成了长期可参与的公共作品。子女叠宫也有其他解释，点灯日期由项目安排决定。",
+        "scores": [
+          3,
+          3
+        ],
+        "account": "揭幕档案保留她的致辞及肖恩等家人参与的影像与照片。",
+        "accountSource": {
+          "title": "《想象和平塔》揭幕实录、照片与小野洋子致辞",
+          "url": "https://www.imaginepeacetower.com/unveiling/"
+        }
+      }
+    ]
+  },
+  {
     "events": [
       {
         "date": "1960-09-05",

@@ -1,5 +1,9 @@
 // Editorial summaries link to the public publisher or transcript, never to a private disk.
 const caseResearchSources = {
+  "gettyOno": [
+    "Getty《一处相遇的地方》· 录音与逐字稿",
+    "https://www.getty.edu/podcasts/recording-artists/yoko-ono/"
+  ],
   "exile": [
     "Founders #420《乔布斯的流亡岁月》 · 既有机器稿",
     "https://podcasts.opennash.com/shows/founders/420-steve-jobs-in-exile-2aa2b3/transcript.txt"
@@ -111,6 +115,63 @@ const caseResearchSources = {
 };
 
 const caseResearch = {
+  "yoko": {
+    "overview": "Getty 用 1990 年访谈原声穿插策展人与两位创作者的讨论，有官方逐字稿。Blank on Blank 则剪辑两人的两段广播访谈，其中一段来自 1969 年蒙特利尔。取材时记下节目讲到了哪一步，然后把时间点交回史料和本站的双盘。",
+    "notes": [
+      {
+        "dates": [
+          "1945"
+        ],
+        "heading": "Getty · 疏散与想象中的晚饭",
+        "depth": "本人回忆加战时背景",
+        "story": "节目从饥饿、姐弟报菜单和战后粮食短缺讲到她后来怎样使用想象。播客可以沿用那个场景作为开头。本站用乙卯运与乙酉年的对应来提问家庭生活为何同时动，战争与疏散是档案事实。",
+        "sources": [
+          "gettyOno"
+        ]
+      },
+      {
+        "dates": [
+          "1960-12-18",
+          "1964-07-20"
+        ],
+        "heading": "Getty · 阁楼、作品指令与《切片》",
+        "depth": "讲到合作方式、两次场地及观众动作",
+        "story": "节目说明阁楼如何聚集创作者，接着比较《葡萄柚》和《切片》怎样请读者、观众实际参与。1965 年纽约录像被用来细看剪切动作。访谈嘉宾分别讨论和平、性别或战争记忆。本站从丁巳运的食伤、甲辰冲原时支和事业宫同位提出另一组问题。",
+        "sources": [
+          "gettyOno"
+        ]
+      },
+      {
+        "dates": [
+          "1966-11",
+          "1969-03-25"
+        ],
+        "heading": "Getty 与 Blank on Blank · 成名前后谁在说话",
+        "depth": "婚姻对作品评价的影响、两人各自的口述",
+        "story": "Getty 请她回看婚姻怎样影响别人看她的工作。节目配的和平行动照片来自蒙特利尔。Blank on Blank 留住两人谈相识和感情的声音。阿姆斯特丹的日期另查官方资料，双盘再对读己酉年、丁卯月同时牵动原来的卯酉两端。",
+        "sources": [
+          "gettyOno",
+          "lennonlove"
+        ]
+      },
+      {
+        "dates": [
+          "1971",
+          "1973 秋",
+          "1980-12-08",
+          "1981-06-12"
+        ],
+        "heading": "用同时代材料补足家庭与丧偶章节",
+        "depth": "Getty 与 1969 年访谈均无完整经过",
+        "story": "京子的监护、分居当事人、RKO 最后一天与唱片封面由各节点史料补足。对标节目所用的做法，是让当事人先开口，再让后来的解释入场。站内用四个时期检查日支受动时分别发生了哪种改变。",
+        "sources": [
+          "gettyOno",
+          "lennonlove"
+        ]
+      }
+    ],
+    "gap": "上述节目提供艺术、家庭史或访谈剪辑的角度。各段八字与紫微是本站据自己的排盘口径所作的回顾读法，保留与同年不同结局的对照。"
+  },
   "jobs": {
     "overview": "David Senra 在两集 Founders 里用不同材料讲同一个转折。第 398 集读乔布斯留下的文字，第 420 集追问他离开苹果的那些年，失败的产品后来去了哪里。Simon 老师另有三集紫微个案和一期时辰复盘。这两份 Founders 文字用经营经历和书信解释转折，均未使用八字或紫微。",
     "notes": [
